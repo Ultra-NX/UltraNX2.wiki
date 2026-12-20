@@ -20,7 +20,7 @@
 
 ### <big>**[Взлом](https://github.com/Ultra-NX/UltraNX2/wiki/RU-3-Jailbreak)**</big>
 <big>Установка и активация взлома Свитч 2<br>
-**(Частично готово)**</big>
+**(Готово, полируется)**</big>
 
 <br>
 
