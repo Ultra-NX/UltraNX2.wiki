@@ -30,7 +30,7 @@
 <br>
 
 <details>
-<summary>Установка через прошитый Switch 1</summary>
+<summary>Установка взлома через прошитый Switch 1</summary>
 <br>
 
 1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
@@ -47,7 +47,7 @@
 
 
 <details>
-<summary>Установка через ESP32-S3</summary>
+<summary>Установка взлома через ESP32-S3</summary>
 <br>
 
 1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2.  
@@ -80,7 +80,7 @@
 
 
 <details>
-<summary>Установка через Linux</summary>
+<summary>Установка взлома через Linux</summary>
 <br>
 
 Требуется полноценный Linux, с Wifi модулем. WSL под Windows не подойдёт из-за ограничений доступа к низкоуровневому Wi-Fi.  
@@ -127,7 +127,7 @@
 <br>
 
 <details>
-<summary>Установка через прошитый Switch 1</summary>
+<summary>Установка взлома через прошитый Switch 1</summary>
 <br>
 
 1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
@@ -171,7 +171,7 @@
         ```
 
 1. Подтвердите нажатием (A). Должно вылезти окно с сохранением файла, если его не появилось, а был только звук - нажмите стрелку вверх, и подтвердите ввод ещё раз на (A)
-1. Закройте игру, и переходите к "Активации Взлома"
+1. Закрываем игру, и переходите к "Активации Взлома"
 
 <br>
 
@@ -180,7 +180,7 @@
 
 
 <details>
-<summary>Установка через ESP32-S3</summary>
+<summary>Установка взлома через ESP32-S3</summary>
 <br>
 
 **WORK IN PROGRESS - В ПРОЦЕССЕ РАБОТЫ!**
@@ -192,7 +192,7 @@
 
 
 <details>
-<summary>Установка через Linux</summary>
+<summary>Установка взлома через Linux</summary>
 <br>
 
 **WORK IN PROGRESS - В ПРОЦЕССЕ РАБОТЫ!**
@@ -214,7 +214,7 @@
 <br>
 
 <details>
-<summary>Установка через прошитый Switch 1</summary>
+<summary>Установка взлома через прошитый Switch 1</summary>
 <br>
 
 **WORK IN PROGRESS - В ПРОЦЕССЕ РАБОТЫ!**
@@ -226,7 +226,7 @@
 
 
 <details>
-<summary>Установка через Linux</summary>
+<summary>Установка взлома через Linux</summary>
 <br>
 Требуется полноценный Linux, с Wifi модулем. WSL под Windows не подойдёт из-за ограничений доступа к низкоуровневому Wi-Fi.  
 
@@ -241,15 +241,34 @@
 
 
 ## SeedSow Lullaby (Demo)
-- Взлом доступен, если вы скачали "игру" заранее, и перенесли в игру сохранение через "Nintendo Switch Online".
+- Взлом доступен, если вы скачали игру заранее, и перенесли в игру сохранение через "Nintendo Switch Online".
     - Или перенесли сейв через JKSV-NX2, если уже взломали приставку другим методом, и хотите создать запасной вход.
 - Для установки взлома в эту игру, вам понадобится локальная сеть/wifi - без доступа к интернету.
 
 
 <br>
 
+
 <details>
-<summary>Установка через ПК</summary>
+<summary>Перенос сохранения (Только для взломанного Свитч 2)</summary>
+<br>
+
+1. Скачиваем хоумбрю [JKSV-NS2-X.X.X.nro](https://github.com/Aster145/JKSV-NS2/releases/latest) и помещаем по пути /switch/JKSV-NS2/ на MicroSD вашего Свитч 2  
+(Уже есть в составе [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/))
+1. Скачиваем архив [seedsow-semi-untethered.zip](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/seedsow-semi-untethered.zip) и помещаем по пути /JKSV/010042D022AEA000/ (/JKSV/0100EE5021C9E000/ для полной версии игры) на MicroSD вашего Свитч 2  
+1. Запускаем на Свитч 2 игру SeedSow Lullaby для создания сохранения на профиле
+1. Закрываем игру, заходим в HB Menu (R+Игра), запускаем JKSV-NS2
+1. Выбираем профиль на который хотим установить сохранение с эксплоитом
+1. Выбираем иконку SeedSow Lullaby - (A) - seedsow-semi-untethered.zip - (Y) - зажать (A)
+1. Сохранение со взломом установлено, переходим в раздел "Активация Взлома"
+
+<br>
+
+</details>
+
+
+<details>
+<summary>Установка взлома через ПК</summary>
 <br>
 
 1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
@@ -262,7 +281,7 @@
     ```sh
     node tools/upload-semi-untethered.cjs --host <SWITCH_2_IP>
     ```
-1. Закройте игру, и переходите к "Активации Взлома"
+1. Закрываем игру, и переходите к "Активации Взлома"
 
 <br>
 
@@ -272,17 +291,86 @@
 
 
 
-## Jinki Resurrection (Demo)
-- Взлом доступен, если вы скачали "игру" заранее, и перенесли в игру сохранение через "Nintendo Switch Online".
+## Hamidashi Creative (Demo)
+- Взлом доступен, если вы скачали игру заранее, и перенесли в игру сохранение через "Nintendo Switch Online".
     - Или перенесли сейв через JKSV-NX2, если уже взломали приставку другим методом, и хотите создать запасной вход.
+- Для установки взлома в эту игру, вам понадобится локальная сеть/wifi - без доступа к интернету.
+
+
+<br>
+
+
+<details>
+<summary>Перенос сохранения (Только для взломанного Свитч 2)</summary>
+<br>
+
+1. Скачиваем хоумбрю [JKSV-NS2-X.X.X.nro](https://github.com/Aster145/JKSV-NS2/releases/latest) и помещаем по пути /switch/JKSV-NS2/ на MicroSD вашего Свитч 2  
+(Уже есть в составе [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/))
+1. Скачиваем архив [hamidashi-semi-untethered.zip](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/hamidashi-semi-untethered.zip) и помещаем по пути /JKSV/0100848014154000/ на MicroSD вашего Свитч 2  
+1. Запускаем на Свитч 2 игру Hamidashi Creative для создания сохранения на профиле
+1. Закрываем игру, заходим в HB Menu (R+Игра), запускаем JKSV-NS2
+1. Выбираем профиль на который хотим установить сохранение с эксплоитом
+1. Выбираем иконку Hamidashi Creative - (A) - hamidashi-semi-untethered.zip - (Y) - зажать (A)
+1. Сохранение со взломом установлено, переходим в раздел "Активация Взлома"
+
+<br>
+
+</details>
+
+
+<details>
+<summary>Установка взлома через ПК</summary>
+<br>
+
+1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
+(Или качаем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Скачиваем репозиторий [hamidashi-semi-untethered](https://github.com/leanne-purple/hamidashi-semi-untethered) - (Code - Download ZIP) и распаковываем в удобном месте
+1. Запускаем на Свитч 2 игру Hamidashi Creative, нажимаем (Y)
+1. Заходим в папку hamidashi-semi-untethered-main, открываем терминал (Shift + ПКМ - Открыть в Терминале)
+1. Вводим команду, IPv4 вашего Switch 2 можно посмотреть в настройках - интернет на консоли
+
+    ```sh
+    node tools/upload-semi-untethered.cjs --host <SWITCH_2_IP>
+    ```
+1. Закрываем игру, и переходите к "Активации Взлома"
+
+<br>
+
+</details>
+
+<br>
+
+
+
+## Jinki Resurrection
+- Только дополнительная точка входа - если вы уже взломали приставку другим методом и хотите создать запасной вход.
     - Можно найти на картридже/на Mig Switch.
 - Для установки взлома в эту игру, вам понадобится локальная сеть/wifi - без доступа к интернету.
 
 
 <br>
 
+
 <details>
-<summary>Установка через ПК</summary>
+<summary>Перенос сохранения (Только для взломанного Свитч 2)</summary>
+<br>
+
+1. Скачиваем хоумбрю [JKSV-NS2-X.X.X.nro](https://github.com/Aster145/JKSV-NS2/releases/latest) и помещаем по пути /switch/JKSV-NS2/ на MicroSD вашего Свитч 2  
+(Уже есть в составе [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/))
+1. Скачиваем архив [Jinkies.zip](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/Jinkies.zip) и помещаем по пути /JKSV/0100C0501396E000/ на MicroSD вашего Свитч 2  
+1. Запускаем на Свитч 2 игру Jinki Resurrection для создания сохранения на профиле
+1. Закрываем игру, заходим в HB Menu (R+Игра), запускаем JKSV-NS2
+1. Выбираем профиль на который хотим установить сохранение с эксплоитом
+1. Выбираем иконку Jinki Resurrection - (A) - Jinkies.zip - (Y) - зажать (A)
+1. Сохранение со взломом установлено, переходим в раздел "Активация Взлома"
+
+<br>
+
+</details>
+
+
+<details>
+<summary>Установка взлома через ПК</summary>
 <br>
 
 1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
@@ -295,7 +383,7 @@
     ```sh
     node tools/upload-semi-untethered.cjs --host <SWITCH_2_IP>
     ```
-1. Закройте игру, и переходите к "Активации Взлома"
+1. Закрываем игру, и переходите к "Активации Взлома"
 
 <br>
 
@@ -384,7 +472,7 @@
 
 
 ## Minecraft Bedrock
-- Очень удобный и простой взлом, жаль что требует обязательного наличия друга на аккаунте на Свитч 2
+- Удобный и простой взлом, жаль что требует обязательного наличия друга на аккаунте на Свитч 2
 
 <details>
 <summary>Активация BedROP</summary>
@@ -433,7 +521,32 @@
 <br>
 
 
-## Jinki Resurrection (Demo)
+## Hamidashi Creative (Demo)
+- Очень стабильный и быстрый вариант взлома, если у вас есть эта игра/демо, и вы взломали другим способом - имеет смысл перейти на активацию взлома через Hamidashi
+
+<details>
+<summary>Активация hamidashi-semi-untethered</summary>
+<br>
+
+1. Переводим консоль в "Режим полёта" и перезагружаемся хард-ребутом.
+1. Запускаем Hamidashi Creative через профиль, в который устанавливали сохранение с эксплоитом
+1. Нажимаем (A), начнётся процесс взлома:
+
+   - Программа совершит 10 "ранов" - попыток взлома.
+   - Если ни одной успешной не было, хард ребутаем консоль, и пробуем снова.
+   - Убедитесь, что вы поставили сохранение hamidashi-semi-untethered в отдельный, пустой профиль только для активации эксплоита.
+
+1. Если вам напишет "KaiHEN booted - You can close hamidashi now", поздравляю, вы только что успешно взломали Свитч 2!  
+Закрывайте игру, переходите в раздел Вики "Использование".
+
+<br>
+
+</details>
+
+<br>
+
+
+## Jinki Resurrection
 - Очень стабильный и быстрый вариант взлома, если у вас есть эта игра/демо, и вы взломали другим способом - имеет смысл перейти на активацию взлома через Jinki
 
 <details>
