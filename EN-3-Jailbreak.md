@@ -1,52 +1,53 @@
-# Взлом
-**У вас уже есть всё необходимое для прошивки, осталось главное - установить и запустить kaiHEN на Свитч 2, (и не получить брик)**
+**<big><big>Translated by an AI, if you find any errors or issues, please let me know on Telegram at @redraz</big></big>**
 
-**Пункты кликабельны - нажмите чтобы узнать подробнее**
+# Jailbreak
+**You already have everything you need for jailbreaking, the only thing left is the main part - to install and launch kaiHEN on the Switch 2, (and not get a brick)**
 
-
-## Последняя проверка
-- Перед установкой эксплоита, убедитесь, что у вас подходящая версия HOS - 23.0.1, если это не так, обновите консоль до этой версии по инструкции из раздела ``Подготовка`` (пока не готово)
-- Для некоторых способов взлома требуется локальная сеть/wifi - без доступа к интернету, чтобы не получить SuperNAG
-- Можно воспользоваться 90DNS, если вы достаточно рискованный/смелый/безбашенный
-- Для некоторых способов установки требуется [Python3](https://www.python.org/downloads/) и [Node.js](https://nodejs.org/en/download) на ПК
-- Вам стоит создать отдельный профиль на консоли для сохранения с эксплоитом  
-Так он надёжнее срабатывает, и вы его не затрёте используя разные хоумбрю для запуска дампов
-- Кнопки в гайдах подписываются так: (X) - икс, (+) - плюс, (-) - минус и так далее
+**The points are clickable - press to learn more**
 
 
-<br>
+## Final check
+- Before installing the exploit, make sure you have the correct HOS version - 23.0.1; if not, update the console to this version according to the instructions from the ``Preparation`` section (not ready yet)
+- Some hacking methods require a local network/wifi - without internet access, so as not to get SuperNAG
+- You can use 90DNS if you are risky/bold/reckless enough
+- Some installation methods require [Python3](https://www.python.org/downloads/) and [Node.js](https://nodejs.org/en/download) on a PC
+- You should create a separate profile on the console for saving the exploit  
+This way it triggers more reliably, and you won't overwrite it using different homebrew for launching dumps
+- Buttons in the guides are labeled like this: (X) - ex, (+) - plus, (-) - minus, and so on
 
-# Точки входа
-**Выберите подходящий вам вариант. Выбор варианта зависит от подготовленного сохранения, наличия/отсутствия SuperNAG, и наличия/отсутствия друзей на аккаунте в консоли**
-
-**Советую по возможности иметь несколько подготовленных точек входа**
 
 <br>
 
+# Entry points
+**Choose the option that suits you. The choice of option depends on the prepared save, the presence/absence of SuperNAG, and the presence/absence of friends on the account on the console**
+
+**I advise having several prepared entry points if possible**
+
+<br>
 
 
 
 
 ## Civilization VII
-- Самый популярный метод, так как только его возможно использовать на голой консоли, без перенесённых сохранений/добавленных друзей
-- Взлом срабатывает заметно чаще, если у вас картридж Civ7 вместо Mig Switch, и если у вас MicroSD Express вместо обычной
+- The most popular method, since it is the only one that can be used on a bare console, without transferred saves/added friends
+- The hack triggers noticeably more often if you have a Civ7 cartridge instead of Mig Switch, and if you have a MicroSD Express instead of a regular one
 
-    - Можно использовать картридж/Mig Switch
-    - Игра в "Чёрном Списке" (SuperNAG) - если консоль подключалась к интернету после 10.11.26, способ для вас закрыт
-        - На уже прошитой консоли можно очистить "Чёрный Список" (SuperNAG)
+    - You can use a cartridge/Mig Switch
+    - The game is on the "Blacklist" (SuperNAG) - if the console has been connected to the internet after 10.11.26, this method is closed for you
+        - On an already hacked console, you can clear the "Blacklist" (SuperNAG)
 
 <br>
 
 <details>
-<summary>Установка эксплоита через прошитый Switch 1</summary>
+<summary>Installing the exploit via a hacked Switch 1</summary>
 <br>
 
-1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
-(Или качаем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
-1. Скачиваем хоумбрю [Civ-Autoloader-S1](https://github.com/SeanHeuc/Civ-Autoloader/releases/latest/) и закидываем на прошитый Свитч 1, в папку /switch 
-1. Запускаем на Свитч 2 картридж/Mig Switch с Civilization VII, заходим в сетевую игру - беспроводная - RS (Нажатие на правый стик) - (+) (кнопка плюс)
-1. Заходим в ХБ Меню на прошитом Свитч 1 через R+Альбом - открываем Civ-Autoloader-S1, нажимаем "R"
-1. Должна начаться передача сохранения с эксплоитом, ждите надписи "Install finished", и переходим к "Активации эксплоита"
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) build and unpack the contents of the archive to the MicroSD of your Switch 2  
+(Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Download the homebrew [Civ-Autoloader-S1](https://github.com/SeanHeuc/Civ-Autoloader/releases/latest/) and put it on the hacked Switch 1, in the /switch folder 
+1. Launch the cartridge/Mig Switch with Civilization VII on the Switch 2, go to network play - wireless - RS (Press the right stick) - (+) (plus button)
+1. Go to the HB Menu on the hacked Switch 1 via R+Album - open Civ-Autoloader-S1, press "R"
+1. The transfer of the save with the exploit should begin, wait for the "Install finished" message, and proceed to "Exploit activation"
 
 <br>
 
@@ -56,36 +57,36 @@
 
 
 <details>
-<summary>Установка эксплоита через ESP32-S3</summary>
+<summary>Installing the exploit via ESP32-S3</summary>
 <br>
 
-- Требуется [Python3](https://www.python.org/downloads/)
+- Requires [Python3](https://www.python.org/downloads/)
 
 <br>
 
 
-1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2.  
-(Или качаем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
-1. Скачиваем архив с прошивкой для ESP32-S3 [Civ-Autoloader-esp32](https://github.com/SeanHeuc/Civ-Autoloader/releases/latest/) и распаковываем в удобное место
-1. Помещаем ваш файл "prod.keys" в эту папку с прошивкой для ESP32-S3  
-(если вы скачаете его из интернета - ниндзя Нинтендо вас накажут)
-1. Подключаем ESP32-S3 по USB к ПК
-1. Заходим в папку с прошивкой для ESP32-S3, нажимаем shift + ПКМ по пустому месту - открыть в терминале
-1. Вводим по очереди две команды
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) build and unpack the contents of the archive to the MicroSD of your Switch 2.  
+(Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Download the archive with the firmware for ESP32-S3 [Civ-Autoloader-esp32](https://github.com/SeanHeuc/Civ-Autoloader/releases/latest/) and unpack it to a convenient location
+1. Place your "prod.keys" file into this folder with the firmware for ESP32-S3  
+(if you download it from the internet - the Nintendo ninjas will punish you)
+1. Connect the ESP32-S3 via USB to the PC
+1. Go into the folder with the firmware for ESP32-S3, press shift + RMB on an empty space - open in terminal
+1. Enter two commands in sequence
 
     ```sh
     py -m pip install esptool
     py -3 flash_prebuilt.py --keys ./prod.keys
     ```
-    Команды для MAC/Linux
+    Commands for MAC/Linux
     ```sh
     python3 -m pip install esptool
     python3 flash_prebuilt.py --keys ./prod.keys
     ```
-1. Запускаем на Свитч 2 картридж/Mig Switch с Civilization VII, выбрав отдельный профиль для эксплоита
-1. Заходим в сетевую игру - беспроводная - RS (Нажатие на правый стик) - (+) (кнопка плюс)
-1. С подключенным питанием к ESP32-S3 (можно не отключать от пк после установки прошивки выше), нажимаем на кнопку на плате
-1. Должна начаться передача сохранения с эксплоитом, ждите надписи "Install finished", и переходим к "Активации эксплоита"
+1. Launch the cartridge/Mig Switch with Civilization VII on the Switch 2, having selected a separate profile for the exploit
+1. Go to network play - wireless - RS (Press the right stick) - (+) (plus button)
+1. With power connected to the ESP32-S3 (you don't have to disconnect it from the PC after flashing above), press the button on the board
+1. The transfer of the save with the exploit should begin, wait for the "Install finished" message, and proceed to "Exploit activation"
 
 <br>
 
@@ -95,19 +96,19 @@
 
 
 <details>
-<summary>Установка эксплоита через Linux</summary>
+<summary>Installing the exploit via Linux</summary>
 <br>
 
-- Требуется полноценный Linux, с Wifi модулем. WSL под Windows не подойдёт из-за ограничений доступа к низкоуровневому Wi-Fi.
-- Требуется [Node.js](https://nodejs.org/en/download)
+- A full-fledged Linux with a Wifi module is required. WSL under Windows will not work due to restrictions on low-level Wi-Fi access.
+- Requires [Node.js](https://nodejs.org/en/download)
 
 <br>
 
-1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
-(Или качаем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
-1. Если у вас не стоит пароль sudo - задайте его командой passwd в терминале (вводимые символы будут невидимыми, не ошибайтесь, сбросить пароль будет очень сложно)
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) build and unpack the contents of the archive to the MicroSD of your Switch 2  
+(Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. If you don't have a sudo password set - set it with the passwd command in the terminal (the entered characters will be invisible, don't make a mistake, resetting the password will be very difficult)
 
-1. Скачиваем репозиторий Civ-Autoloader, и устанавливаем окружение
+1. Download the Civ-Autoloader repository, and install the environment
 
     ```sh
     cd ~
@@ -119,17 +120,17 @@
     npm install
     ```
 
-1. Помещаем ваш файл "prod.keys" в папку: ~/Civ-Autoloader/packages/installer/linux/  
-(если вы скачаете его из интернета - ниндзя Нинтендо вас накажут)
-1. Запускаем на Свитч 2 картридж/Mig Switch с Civilization VII, выбрав отдельный профиль для эксплоита
-1. Заходим в сетевую игру - беспроводная - RS (Нажатие на правый стик) - (+)
-1. Вводим команды
+1. Place your "prod.keys" file into the folder: ~/Civ-Autoloader/packages/installer/linux/  
+(if you download it from the internet - the Nintendo ninjas will punish you)
+1. Launch the cartridge/Mig Switch with Civilization VII on the Switch 2, having selected a separate profile for the exploit
+1. Go to network play - wireless - RS (Press the right stick) - (+)
+1. Enter the commands
 
     ```sh
     cd ~/Civ-Autoloader/packages/installer/linux
     node index.js --verbose
     ```
-1. Должна начаться передача сохранения с эксплоитом, ждите надписи "Install finished", и переходим к "Активации эксплоита"
+1. The transfer of the save with the exploit should begin, wait for the "Install finished" message, and proceed to "Exploit activation"
 
 <br>
 
@@ -141,20 +142,20 @@
 
 
 <details>
-<summary>Активация эксплоита Civ-Autoinstaller</summary>
+<summary>Civ-Autoinstaller exploit activation</summary>
 <br>
 
-1. Переводим консоль в "Режим полёта" и перезагружаемся хард-ребутом
-1. Запускаем Civilization VII через профиль, в который устанавливали сохранение с эксплоитом
-1. Нажимаем "Загрузить Игру", начнётся процесс взлома:
+1. Put the console into "Airplane mode" and reboot with a hard reboot
+1. Launch Civilization VII through the profile into which you installed the save with the exploit
+1. Press "Load Game", the hacking process will begin:
 
-   - Программа совершит 10 "ранов" - попыток взлома
-   - Если ни одной успешной не было, вам предложит перезапустить игру и попробовать снова - игнорируем, хард ребутим консоль, и пробуем снова
-   - Если у вас уже 3+ ребута после 10/10 неудачных попыток пишет "No positive waves run" - что-то идёт не так, возможно стоит чуть дольше держать консоль выключенной между попытками, или чуть дольше проводить в меню игры, перед нажатием "Загрузка Игры"
-   - Убедитесь, что вы поставили сохранение с Civ-Autoinstaller в отдельный, пустой профиль только для активации эксплоита
+   - The program will perform 10 "runs" - hacking attempts
+   - If none were successful, you will be offered to restart the game and try again - ignore it, hard reboot the console, and try again
+   - If you already have 3+ reboots after 10/10 failed attempts and it says "No positive waves run" - something is going wrong, maybe you should keep the console turned off a bit longer between attempts, or spend a bit longer in the game menu before pressing "Load Game"
+   - Make sure you put the save with Civ-Autoinstaller into a separate, empty profile only for exploit activation
 
-1. Если вам напишет "KaiHEN booted - You can close Civ7 now", поздравляю, вы только что успешно взломали Свитч 2!  
-Закрывайте игру, переходим в раздел Вики "Использование"
+1. If it says "KaiHEN booted - You can close Civ7 now", congratulations, you have just successfully hacked the Switch 2!  
+Close the game, proceed to the Wiki section "Usage"
 
 </details>
 
@@ -165,13 +166,13 @@
 
 
 ## SmileBASIC 4
-- Взлом через SmileBASIC 4 очень неудобный, требует каждый раз обязательного участия ПК  
-- Если у вас работает SB4 - у вас нет SuperNAG, и вам лучше купить Civ7/Mig Switch  
-- Целесообразно взламывать через SB4, если у вас уже есть другие точки входа (игры) без перенесённого сохранения, и после взлома через SB4 - вы сможете перенести сохранение с эксплоитом в эти игры с помощью JKSV-NS2
+- Hacking via SmileBASIC 4 is very inconvenient, it requires mandatory PC involvement every time
+- If SB4 works for you - you don't have SuperNAG, and you'd better buy Civ7/Mig Switch
+- It is advisable to hack via SB4 if you already have other entry points (games) without a transferred save, and after hacking via SB4 - you can transfer the save with the exploit to these games using JKSV-NS2
 
-    - Digital Only - если вы не скачали её заранее, до 10.11.26, способ для вас закрыт
-    - Игра в "Чёрном Списке" (SuperNAG) - если консоль подключалась к интернету после 10.11.26, способ для вас закрыт
-    - На уже прошитой консоли можно очистить "Чёрный Список" (SuperNAG)
+    - Digital Only - if you didn't download it beforehand, before 10.11.26, this method is closed for you
+    - The game is on the "Blacklist" (SuperNAG) - if the console has been connected to the internet after 10.11.26, this method is closed for you
+    - On an already hacked console, you can clear the "Blacklist" (SuperNAG)
 
 <br>
 
@@ -179,55 +180,55 @@
 
 
 <details>
-<summary>Установка эксплоита через прошитый Switch 1</summary>
+<summary>Installing the exploit via a hacked Switch 1</summary>
 <br>
 
-- Требуется [Python3](https://www.python.org/downloads/)
+- Requires [Python3](https://www.python.org/downloads/)
 
 <br>
 
-1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
-(Или качаем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
-1. Скачиваем архив [ns2jb-main](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/ns2jb-main.zip) и распаковываем в удобном месте
-1. Из архива с Ультрой достаньте папку "kaihen" и поместите в папку "ns2jb-main"  
-(Или из скачанного вами kaiHEN)
-1. Скачиваем хоумбрю [nxhid-kvm.nro](https://github.com/jancrtl/nxhid-kvm/releases/latest/) и закидываем на прошитый Свитч 1, в папку /switch, так же скачиваем оттуда архив [nxhid-kvm-x.x.x.zip](https://github.com/jancrtl/nxhid-kvm/releases/latest/), создаём в удобном месте папку nxhid-kvm и распаковываем в неё архив
-1. Копируем из папки ns2jb файл bootstrap.bas в папку nxhid-kvm
-1. Запускаем на Свитч 2 игру SmileBASIC 4, нажимаем "Make new program" - (X)
-1. Заходим в ХБ Меню на прошитом Свитч 1 через R+Игра - открываем NXHID KVM, подключаем проводом type-c - type-c к Свитч 2 (в нижний порт)
-1. Заходим в папку nxhid-kvm, нажимаем shift + ПКМ по пустому месту - открыть в терминале
-1. Вводим команду, IPv4 вашего Switch 1 видно в nxhid-kvm.nro
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) build and unpack the contents of the archive to the MicroSD of your Switch 2  
+(Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Download the [ns2jb-main](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/ns2jb-main.zip) archive and unpack it to a convenient location
+1. From the Ultra archive, take the "kaihen" folder and place it into the "ns2jb-main" folder  
+(Or from the kaiHEN you downloaded)
+1. Download the homebrew [nxhid-kvm.nro](https://github.com/jancrtl/nxhid-kvm/releases/latest/) and put it on the hacked Switch 1, in the /switch folder, also download the [nxhid-kvm-x.x.x.zip](https://github.com/jancrtl/nxhid-kvm/releases/latest/) archive from there, create a folder nxhid-kvm in a convenient location and unpack the archive into it
+1. Copy the bootstrap.bas file from the ns2jb folder into the nxhid-kvm folder
+1. Launch the game SmileBASIC 4 on the Switch 2, press "Make new program" - (X)
+1. Go to the HB Menu on the hacked Switch 1 via R+Game - open NXHID KVM, connect with a type-c - type-c cable to the Switch 2 (into the bottom port)
+1. Go into the nxhid-kvm folder, press shift + RMB on an empty space - open in terminal
+1. Enter the command, the IPv4 of your Switch 1 is visible in nxhid-kvm.nro
 
-    - Если у вас Windows
+    - If you have Windows
   
         ```sh
         cmd /c "py client/nxhid.py <SWITCH_1_IP> text --delay 0.02 --newline-sequence ENTER,HOME,CTRL+DELETE < bootstrap.bas"
         ```
 
-    - Если у вас MAC/Linux
+    - If you have MAC/Linux
   
         ```sh
         python3 client/nxhid.py <SWITCH_1_IP> text --delay 0.02 --newline-sequence ENTER,HOME,CTRL+DELETE < bootstrap.bas
         ```
 
-1. Должен начаться ввод bootstrap.bas, ждём, когда ввод остановится - нажимаем (X)
-1. Открываем в браузере <SWITCH_1_IP>:8080, указанный в программе nxhid-kvm.nro как Web UI
-1. В Web UI будет удобное поле для вставки команд - TYPE TEXT, туда и вводим команду
+1. The input of bootstrap.bas should begin, wait until the input stops - press (X)
+1. Open <SWITCH_1_IP>:8080 in the browser, specified in the nxhid-kvm.nro program as Web UI
+1. In the Web UI there will be a convenient field for inserting commands - TYPE TEXT, enter the command there
 
-    - Если у вас полная версия
+    - If you have the full version
   
         ```sh
         SAVE "TXT:NS2",0
         ```
 
-    - Если у вас Demo
+    - If you have the Demo
   
         ```sh
         PRGEDIT 0:C$="":FOR I=0 TO PRGSIZE(0)-1:C$=C$+PRGGET$() :NEXT:SAVEV "TXT:NS2",C$
         ```
 
-1. Подтвердите нажатием (A). Должно вылезти окно с сохранением файла, если его не появилось, а был только звук - нажмите стрелку вверх, и подтвердите ввод ещё раз на (A)
-1. Закрываем игру, и переходим к "Активации эксплоита"
+1. Confirm by pressing (A). A file save window should pop up; if it didn't appear, and there was only a sound - press the up arrow, and confirm the input again with (A)
+1. Close the game, and proceed to "Exploit activation"
 
 <br>
 
@@ -237,10 +238,10 @@
 
 
 <details>
-<summary>Установка эксплоита через ESP32-S3</summary>
+<summary>Installing the exploit via ESP32-S3</summary>
 <br>
 
-**WORK IN PROGRESS - В ПРОЦЕССЕ РАБОТЫ!**
+**WORK IN PROGRESS!**
 
 <br>
 
@@ -250,10 +251,10 @@
 
 
 <details>
-<summary>Установка эксплоита через Linux</summary>
+<summary>Installing the exploit via Linux</summary>
 <br>
 
-**WORK IN PROGRESS - В ПРОЦЕССЕ РАБОТЫ!**
+**WORK IN PROGRESS!**
 
 <br>
 
@@ -265,21 +266,21 @@
 
 
 <details>
-<summary>Активация эксплоита ns2jb</summary>
+<summary>ns2jb exploit activation</summary>
 <br>
 
-- Требуется локальная сеть/wifi - без доступа к интернету
+- Requires a local network/wifi - without internet access
 
 <br>
 
-1. Отключаем "Режим полёта" и перезагружаемся хард-ребутом
-1. Запускаем SmileBASIC 4 через профиль, в который устанавливали bootstrap.bas
-1. Заходим в ХБ Меню на прошитом Свитч 1 через R+Игра - открываем NXHID KVM, подключаем проводом type-c - type-c к Свитч 2 (в нижний порт)
-1. Открываем в браузере <SWITCH_1_IP>:8080, указанный в программе nxhid-kvm.nro как Web UI
-1. В Web UI будет удобное поле для вставки команд - TYPE TEXT, туда и вводим команды, подтверждая каждую кнопкой (A)
-   - Не забывайте удалять из поля ввода прошлую команду, перед отправкой следующей
-   - IPv4 вашего Switch 2 можно посмотреть в настройках - интернет на консоли
-   - После ввода "REMOVE" у вас должно выдать "The Out of memory", если вам написало что-то другое - надо заново закидывать bootstrap.bas
+1. Turn off "Airplane mode" and reboot with a hard reboot
+1. Launch SmileBASIC 4 through the profile into which you installed bootstrap.bas
+1. Go to the HB Menu on the hacked Switch 1 via R+Game - open NXHID KVM, connect with a type-c - type-c cable to the Switch 2 (into the bottom port)
+1. Open <SWITCH_1_IP>:8080 in the browser, specified in the nxhid-kvm.nro program as Web UI
+1. In the Web UI there will be a convenient field for inserting commands - TYPE TEXT, enter the commands there, confirming each with the (A) button
+   - Don't forget to delete the previous command from the input field before sending the next one
+   - The IPv4 of your Switch 2 can be viewed in settings - internet on the console
+   - After entering "REMOVE" you should get "The Out of memory", if it says something else - you need to re-upload bootstrap.bas
 
     ```sh
     LOAD "TXT:NS2"
@@ -288,16 +289,16 @@
     V=START(39380,SWITCH_2_IP)
     ```
 
-1. Заходим в папку ns2jb-main, нажимаем shift + ПКМ по пустому месту - открыть в терминале
-1. Вводим команду, и выбираем IP вашего Switch 2
+1. Go into the ns2jb-main folder, press shift + RMB on an empty space - open in terminal
+1. Enter the command, and select the IP of your Switch 2
   
     ```sh
     node hen.cjs --dir ./kaihen/bin/
     ```
 
-1. Теперь ждём. Если процесс взлома завершится на 2/4 или 3/4 - перезагружаем консоль хард-ребутом и начинаем активацию сначала
-1. Если процесс дошёл до 4/4 и завершился успешно - поздравляю, вы только что успешно взломали Свитч 2!  
-Закрывайте игру, переходим в раздел Вики "Использование"
+1. Now wait. If the hacking process stops at 2/4 or 3/4 - hard reboot the console and start activation again
+1. If the process reached 4/4 and completed successfully - congratulations, you have just successfully hacked the Switch 2!  
+Close the game, proceed to the Wiki section "Usage"
 
 <br>
 
@@ -310,11 +311,11 @@
 
 
 ## Minecraft Bedrock
-- Очень быстрая и надёжная активация эксплоита, даже с Mig Switch/Обычной MicroSD
+- Very fast and reliable exploit activation, even with Mig Switch/Regular MicroSD
 
-    - Можно использовать картридж/Mig Switch
-    - Требует наличия на консоли аккаунта с хотя бы 1 другом
-        - Или сохранения установленного через JKSV-NX2 на уже прошитом Свитч 2
+    - You can use a cartridge/Mig Switch
+    - Requires an account with at least 1 friend on the console
+        - Or a save installed via JKSV-NX2 on an already hacked Switch 2
 
 
 <br>
@@ -323,23 +324,23 @@
 
 
 <details>
-<summary>Перенос сохранения с эксплоитом</summary>
+<summary>Transferring the save with the exploit</summary>
 <br>
 
-- Только для взломанного Свитч 2
-- Требуется версия игры 1.26.62
-   - На обеих консолях - выберите игру на домашнем экране - (+) - Обновление программы - Согласовать версии пользователей поблизости - Далее - Создать/Войти в группу - Начать обмен данными
+- Only for a hacked Switch 2
+- Game version 1.26.62 is required
+   - On both consoles - select the game on the home screen - (+) - Software update - Match user versions nearby - Next - Create/Join a group - Start data exchange
 
 <br>
 
-1. Скачиваем хоумбрю [JKSV-NS2-X.X.X.nro](https://github.com/Aster145/JKSV-NS2/releases/latest) и помещаем по пути /switch/JKSV-NS2/ на MicroSD вашего Свитч 2  
-(Уже есть в составе [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/))
-1. Скачиваем архив [MCSwitchFS-kaiHEN.zip](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/MCSwitchFS-kaiHEN.zip) и помещаем по пути /JKSV/0100D71004694000/ на MicroSD вашего Свитч 2
-1. Запускаем на Свитч 2 игру Minecraft Bedrock для создания сохранения на профиле
-1. Закрываем игру, заходим в HB Menu (R+Игра), запускаем JKSV-NS2
-1. Выбираем профиль на который хотим установить сохранение с эксплоитом
-1. Выбираем иконку Minecraft Bedrock - (A) - MCSwitchFS-kaiHEN.zip - (Y) - зажать (A)
-1. Сохранение с эксплоитом установлено, переходим к "Активации эксплоита"
+1. Download the homebrew [JKSV-NS2-X.X.X.nro](https://github.com/Aster145/JKSV-NS2/releases/latest) and place it at the path /switch/JKSV-NS2/ on the MicroSD of your Switch 2  
+(Already included in [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/))
+1. Download the [MCSwitchFS-kaiHEN.zip](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/MCSwitchFS-kaiHEN.zip) archive and place it at the path /JKSV/0100D71004694000/ on the MicroSD of your Switch 2
+1. Launch the game Minecraft Bedrock on the Switch 2 to create a save on the profile
+1. Close the game, go to HB Menu (R+Game), launch JKSV-NS2
+1. Select the profile onto which we want to install the save with the exploit
+1. Select the Minecraft Bedrock icon - (A) - MCSwitchFS-kaiHEN.zip - (Y) - hold (A)
+1. The save with the exploit is installed, proceed to "Exploit activation"
 
 <br>
 
@@ -351,47 +352,47 @@
 
 
 <details>
-<summary>Установка эксплоита через прошитый Switch 1</summary>
+<summary>Installing the exploit via a hacked Switch 1</summary>
 <br>
 
-- Требуется версия игры 1.26.62
-   - На обеих консолях - выберите игру на домашнем экране - (+) - Обновление программы - Согласовать версии пользователей поблизости - Далее - Создать/Войти в группу - Начать обмен данными
-- Требуется [Node.js](https://nodejs.org/en/download)
-- Требуется локальная сеть/wifi - без доступа к интернету
+- Game version 1.26.62 is required
+   - On both consoles - select the game on the home screen - (+) - Software update - Match user versions nearby - Next - Create/Join a group - Start data exchange
+- Requires [Node.js](https://nodejs.org/en/download)
+- Requires a local network/wifi - without internet access
 
 <br>
 
-- Установка BedROP:
+- Installing BedROP:
 
-    1. Открываем терминал (WIN+X - Терминал), вводим команду для входа в аккаунт NSO, а потом - для получения списка друзей. Копируем NSA ID любого друга
-        - Возможно потребуется включение VPN для входа/получение списка друзей
+    1. Open the terminal (WIN+X - Terminal), enter the command to log into the NSO account, and then - to get the friends list. Copy the NSA ID of any friend
+        - You may need to enable VPN to log in/get the friends list
 
         ```sh
         npx nxapi@next nso auth
         npx nxapi@next nso friends
         ```
-    1. Скачиваем хоумбрю [bedropLND-nx1](https://github.com/xiangpenpendexiaoye/bedropLND-nx1/releases/latest/) и закидываем на прошитый Свитч 1, в папку /switch/bedropLND-nx1/
-    1. Создаём на Свитч 1 в папке /switch/bedropLND-nx1/ файл config.ini с строчкой "nsa_id=<Friend_NSA_ID>", подставьте айди вашего друга
-    1. На Свитч 1 открываем ХБ Меню через R+Альбом - запускаем bedropLND-nx1
-    1. Запускаем на Свитч 2 картридж/Mig Switch с Minecraft Bedrock, нажмите вниз и выберите "Больше параметров", нажмите (Y) для переключения на локальную игру
-    1. Нажимаем "Начать" и выбираем появившийся мир BedROP
-    1. Должна начаться передача ресурспака с эксплоитом, ждём захода на сервер, и выходим из него в меню игры
-    1. Произойдёт установка BedROP, закрываем игру и переходим к установке MCSwitchFS-kaiHEN
+    1. Download the homebrew [bedropLND-nx1](https://github.com/xiangpenpendexiaoye/bedropLND-nx1/releases/latest/) and put it on the hacked Switch 1, in the /switch/bedropLND-nx1/ folder
+    1. Create a config.ini file on the Switch 1 in the /switch/bedropLND-nx1/ folder with the line "nsa_id=<Friend_NSA_ID>", substitute your friend's ID
+    1. On the Switch 1, open the HB Menu via R+Album - launch bedropLND-nx1
+    1. Launch the cartridge/Mig Switch with Minecraft Bedrock on the Switch 2, press down and select "More options", press (Y) to switch to local play
+    1. Press "Start" and select the BedROP world that appears
+    1. The transfer of the resource pack with the exploit should begin, wait for it to enter the server, and exit it to the game menu
+    1. BedROP installation will occur, close the game and proceed to installing MCSwitchFS-kaiHEN
 
 <br>
 
-- Установка MCSwitchFS-kaiHEN:
+- Installing MCSwitchFS-kaiHEN:
 
-    1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2
-       - Или берём файлы из скачанного далее MCSwitchFS-kaiHEN
-    1. Скачиваем архив [MCSwitchFS-kaiHEN-vX.X.X.zip](https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/latest/) и распаковываем в удобном месте
-    1. Запускаем на Свитч 2 игру Minecraft Bedrock, нажимаем "Играть". Если выдаст ошибку или зависнет - перезапустите игру и попробуйте ещё раз
-    1. Вводим команду, IPv4 вашего Switch 2 будет написан на экране
+    1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) build and unpack the contents of the archive to the MicroSD of your Switch 2
+       - Or take the files from the MCSwitchFS-kaiHEN downloaded below
+    1. Download the [MCSwitchFS-kaiHEN-vX.X.X.zip](https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/latest/) archive and unpack it to a convenient location
+    1. Launch the game Minecraft Bedrock on the Switch 2, press "Play". If it gives an error or freezes - restart the game and try again
+    1. Enter the command, the IPv4 of your Switch 2 will be written on the screen
 
         ```sh
         node persist/persist-send.mjs <SWITCH_2_IP>
         ```
-    1. Сохранение с эксплоитом установлено, переходим к "Активации эксплоита"
+    1. The save with the exploit is installed, proceed to "Exploit activation"
 
 <br>
 
@@ -401,14 +402,14 @@
 
 
 <details>
-<summary>Установка эксплоита через Linux</summary>
+<summary>Installing the exploit via Linux</summary>
 <br>
 
-- Требуется полноценный Linux, с Wifi модулем. WSL под Windows не подойдёт из-за ограничений доступа к низкоуровневому Wi-Fi.
+- A full-fledged Linux with a Wifi module is required. WSL under Windows will not work due to restrictions on low-level Wi-Fi access.
 
 <br>
 
-**WORK IN PROGRESS - В ПРОЦЕССЕ РАБОТЫ!**
+**WORK IN PROGRESS!**
 
 <br>
 
@@ -421,18 +422,18 @@
 
 
 <details>
-<summary>Активация эксплоита MCSwitchFS-kaiHEN</summary>
+<summary>MCSwitchFS-kaiHEN exploit activation</summary>
 <br>
 
-1. Переводим консоль в "Режим полёта" и перезагружаемся хард-ребутом
-1. Запускаем Minecraft Bedrock через профиль, в который устанавливали эксплоит
-1. Нажимаем "Play", начнётся процесс взлома:
+1. Put the console into "Airplane mode" and reboot with a hard reboot
+1. Launch Minecraft Bedrock through the profile into which you installed the exploit
+1. Press "Play", the hacking process will begin:
 
-   - Программа совершит 6 "ранов" - попыток взлома
-   - Если ни одной успешной не было, и вам предложит перезапустить игру и попробовать снова - игнорируем, хард ребутим консоль, и пробуем снова
+   - The program will perform 6 "runs" - hacking attempts
+   - If none were successful, and you are offered to restart the game and try again - ignore it, hard reboot the console, and try again
 
-1. Если вам напишет "HEN IS RUNNING - Close Minecraft normally", поздравляю, вы только что успешно взломали Свитч 2!  
-Закрывайте игру, переходим в раздел Вики "Использование"
+1. If it says "HEN IS RUNNING - Close Minecraft normally", congratulations, you have just successfully hacked the Switch 2!  
+Close the game, proceed to the Wiki section "Usage"
 
 <br>
 
@@ -445,12 +446,12 @@
 
 
 ## SeedSow Lullaby
-- Игра на движке Artemis - быстрый и надёжный взлом
+- A game on the Artemis engine - fast and reliable hacking
 
-    - Digital Only - если вы не скачали её заранее, до 10.11.26, способ для вас закрыт
-    - Взлом доступен только при наличии подготовленного сохранения:
-        - Перенесённого заранее через "Nintendo Switch Online"
-        - Установленного через JKSV-NX2 на уже прошитом Свитч 2
+    - Digital Only - if you didn't download it beforehand, before 10.11.26, this method is closed for you
+    - Hacking is available only with a prepared save:
+        - Transferred beforehand via "Nintendo Switch Online"
+        - Installed via JKSV-NX2 on an already hacked Switch 2
 
 
 <br>
@@ -459,21 +460,21 @@
 
 
 <details>
-<summary>Перенос сохранения с эксплоитом</summary>
+<summary>Transferring the save with the exploit</summary>
 <br>
 
-- Только для взломанного Свитч 2
+- Only for a hacked Switch 2
 
 <br>
 
-1. Скачиваем хоумбрю [JKSV-NS2-X.X.X.nro](https://github.com/Aster145/JKSV-NS2/releases/latest) и помещаем по пути /switch/JKSV-NS2/ на MicroSD вашего Свитч 2  
-(Уже есть в составе [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/))
-1. Скачиваем архив [seedsow-semi-untethered.zip](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/seedsow-semi-untethered.zip) и помещаем по пути /JKSV/010042D022AEA000/ (/JKSV/0100EE5021C9E000/ для полной версии игры) на MicroSD вашего Свитч 2  
-1. Запускаем на Свитч 2 игру SeedSow Lullaby для создания сохранения на профиле
-1. Закрываем игру, заходим в HB Menu (R+Игра), запускаем JKSV-NS2
-1. Выбираем профиль на который хотим установить сохранение с эксплоитом
-1. Выбираем иконку SeedSow Lullaby - (A) - seedsow-semi-untethered.zip - (Y) - зажать (A)
-1. Сохранение с эксплоитом установлено, переходим к "Активации эксплоита"
+1. Download the homebrew [JKSV-NS2-X.X.X.nro](https://github.com/Aster145/JKSV-NS2/releases/latest) and place it at the path /switch/JKSV-NS2/ on the MicroSD of your Switch 2  
+(Already included in [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/))
+1. Download the [seedsow-semi-untethered.zip](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/seedsow-semi-untethered.zip) archive and place it at the path /JKSV/010042D022AEA000/ (/JKSV/0100EE5021C9E000/ for the full version of the game) on the MicroSD of your Switch 2  
+1. Launch the game SeedSow Lullaby on the Switch 2 to create a save on the profile
+1. Close the game, go to HB Menu (R+Game), launch JKSV-NS2
+1. Select the profile onto which we want to install the save with the exploit
+1. Select the SeedSow Lullaby icon - (A) - seedsow-semi-untethered.zip - (Y) - hold (A)
+1. The save with the exploit is installed, proceed to "Exploit activation"
 
 <br>
 
@@ -485,20 +486,20 @@
 
 
 <details>
-<summary>Установка эксплоита через ПК</summary>
+<summary>Installing the exploit via PC</summary>
 <br>
 
-1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
-(Или качаем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
-1. Скачиваем репозиторий [seedsow-semi-untethered](https://gitlab.com/rushinz/seedsow-semi-untethered) - (Code - Download ZIP) и распаковываем в удобном месте
-1. Запускаем на Свитч 2 игру SeedSow Lullaby, нажимаем (Y)
-1. Заходим в папку seedsow-semi-untethered-main, открываем терминал (Shift + ПКМ - Открыть в Терминале)
-1. Вводим команду, IPv4 вашего Switch 2 можно посмотреть в настройках - интернет на консоли
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) build and unpack the contents of the archive to the MicroSD of your Switch 2  
+(Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Download the [seedsow-semi-untethered](https://gitlab.com/rushinz/seedsow-semi-untethered) repository - (Code - Download ZIP) and unpack it to a convenient location
+1. Launch the game SeedSow Lullaby on the Switch 2, press (Y)
+1. Go into the seedsow-semi-untethered-main folder, open the terminal (Shift + RMB - Open in Terminal)
+1. Enter the command, the IPv4 of your Switch 2 can be viewed in settings - internet on the console
 
     ```sh
     node tools/upload-semi-untethered.cjs --host <SWITCH_2_IP>
     ```
-1. Закрываем игру, и переходим к "Активации эксплоита"
+1. Close the game, and proceed to "Exploit activation"
 
 <br>
 
@@ -510,19 +511,19 @@
 
 
 <details>
-<summary>Активация эксплоита seedsow-semi-untethered</summary>
+<summary>seedsow-semi-untethered exploit activation</summary>
 <br>
 
-1. Переводим консоль в "Режим полёта" и перезагружаемся хард-ребутом
-1. Запускаем SeedSow Lullaby через профиль, в который устанавливали сохранение с эксплоитом
-1. Нажимаем (A), начнётся процесс взлома:
+1. Put the console into "Airplane mode" and reboot with a hard reboot
+1. Launch SeedSow Lullaby through the profile into which you installed the save with the exploit
+1. Press (A), the hacking process will begin:
 
-   - Программа совершит 10 "ранов" - попыток взлома
-   - Если ни одной успешной не было, хард ребутим консоль, и пробуем снова
-   - Убедитесь, что вы поставили сохранение seedsow-semi-untethered в отдельный, пустой профиль только для активации эксплоита
+   - The program will perform 10 "runs" - hacking attempts
+   - If none were successful, hard reboot the console, and try again
+   - Make sure you put the seedsow-semi-untethered save into a separate, empty profile only for exploit activation
 
-1. Если вам напишет "KaiHEN booted - You can close seedsow now", поздравляю, вы только что успешно взломали Свитч 2!  
-Закрывайте игру, переходим в раздел Вики "Использование"
+1. If it says "KaiHEN booted - You can close seedsow now", congratulations, you have just successfully hacked the Switch 2!  
+Close the game, proceed to the Wiki section "Usage"
 
 <br>
 
@@ -535,12 +536,12 @@
 
 
 ## Hamidashi Creative
-- Игра на движке Artemis - быстрый и надёжный взлом
+- A game on the Artemis engine - fast and reliable hacking
 
-    - Digital Only - если вы не скачали её заранее, до 10.11.26, способ для вас закрыт
-    - Взлом доступен только при наличии подготовленного сохранения:
-        - Перенесённого заранее через "Nintendo Switch Online"
-        - Установленного через JKSV-NX2 на уже прошитом Свитч 2
+    - Digital Only - if you didn't download it beforehand, before 10.11.26, this method is closed for you
+    - Hacking is available only with a prepared save:
+        - Transferred beforehand via "Nintendo Switch Online"
+        - Installed via JKSV-NX2 on an already hacked Switch 2
 
 
 <br>
@@ -549,21 +550,21 @@
 
 
 <details>
-<summary>Перенос сохранения с эксплоитом</summary>
+<summary>Transferring the save with the exploit</summary>
 <br>
 
-- Только для взломанного Свитч 2
+- Only for a hacked Switch 2
 
 <br>
 
-1. Скачиваем хоумбрю [JKSV-NS2-X.X.X.nro](https://github.com/Aster145/JKSV-NS2/releases/latest) и помещаем по пути /switch/JKSV-NS2/ на MicroSD вашего Свитч 2  
-(Уже есть в составе [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/))
-1. Скачиваем архив [hamidashi-semi-untethered.zip](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/hamidashi-semi-untethered.zip) и помещаем по пути /JKSV/0100848014154000/ (/JKSV/01006FF014152000/ для полной версии игры) на MicroSD вашего Свитч 2  
-1. Запускаем на Свитч 2 игру Hamidashi Creative для создания сохранения на профиле
-1. Закрываем игру, заходим в HB Menu (R+Игра), запускаем JKSV-NS2
-1. Выбираем профиль на который хотим установить сохранение с эксплоитом
-1. Выбираем иконку Hamidashi Creative - (A) - hamidashi-semi-untethered.zip - (Y) - зажать (A)
-1. Сохранение с эксплоитом установлено, переходим к "Активации эксплоита"
+1. Download the homebrew [JKSV-NS2-X.X.X.nro](https://github.com/Aster145/JKSV-NS2/releases/latest) and place it at the path /switch/JKSV-NS2/ on the MicroSD of your Switch 2  
+(Already included in [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/))
+1. Download the [hamidashi-semi-untethered.zip](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/hamidashi-semi-untethered.zip) archive and place it at the path /JKSV/0100848014154000/ (/JKSV/01006FF014152000/ for the full version of the game) on the MicroSD of your Switch 2  
+1. Launch the game Hamidashi Creative on the Switch 2 to create a save on the profile
+1. Close the game, go to HB Menu (R+Game), launch JKSV-NS2
+1. Select the profile onto which we want to install the save with the exploit
+1. Select the Hamidashi Creative icon - (A) - hamidashi-semi-untethered.zip - (Y) - hold (A)
+1. The save with the exploit is installed, proceed to "Exploit activation"
 
 <br>
 
@@ -575,20 +576,20 @@
 
 
 <details>
-<summary>Установка эксплоита через ПК</summary>
+<summary>Installing the exploit via PC</summary>
 <br>
 
-1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
-(Или качаем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
-1. Скачиваем репозиторий [hamidashi-semi-untethered](https://github.com/leanne-purple/hamidashi-semi-untethered) - (Code - Download ZIP) и распаковываем в удобном месте
-1. Запускаем на Свитч 2 игру Hamidashi Creative, нажимаем (Y)
-1. Заходим в папку hamidashi-semi-untethered-main, открываем терминал (Shift + ПКМ - Открыть в Терминале)
-1. Вводим команду, IPv4 вашего Switch 2 можно посмотреть в настройках - интернет на консоли
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) build and unpack the contents of the archive to the MicroSD of your Switch 2  
+(Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Download the [hamidashi-semi-untethered](https://github.com/leanne-purple/hamidashi-semi-untethered) repository - (Code - Download ZIP) and unpack it to a convenient location
+1. Launch the game Hamidashi Creative on the Switch 2, press (Y)
+1. Go into the hamidashi-semi-untethered-main folder, open the terminal (Shift + RMB - Open in Terminal)
+1. Enter the command, the IPv4 of your Switch 2 can be viewed in settings - internet on the console
 
     ```sh
     node tools/upload-semi-untethered.cjs --host <SWITCH_2_IP>
     ```
-1. Закрываем игру, и переходим к "Активации эксплоита"
+1. Close the game, and proceed to "Exploit activation"
 
 <br>
 
@@ -600,19 +601,19 @@
 
 
 <details>
-<summary>Активация эксплоита hamidashi-semi-untethered</summary>
+<summary>hamidashi-semi-untethered exploit activation</summary>
 <br>
 
-1. Переводим консоль в "Режим полёта" и перезагружаемся хард-ребутом
-1. Запускаем Hamidashi Creative через профиль, в который устанавливали сохранение с эксплоитом
-1. Нажимаем (A), начнётся процесс взлома:
+1. Put the console into "Airplane mode" and reboot with a hard reboot
+1. Launch Hamidashi Creative through the profile into which you installed the save with the exploit
+1. Press (A), the hacking process will begin:
 
-   - Программа совершит 10 "ранов" - попыток взлома
-   - Если ни одной успешной не было, хард ребутим консоль, и пробуем снова
-   - Убедитесь, что вы поставили сохранение hamidashi-semi-untethered в отдельный, пустой профиль только для активации эксплоита
+   - The program will perform 10 "runs" - hacking attempts
+   - If none were successful, hard reboot the console, and try again
+   - Make sure you put the hamidashi-semi-untethered save into a separate, empty profile only for exploit activation
 
-1. Если вам напишет "KaiHEN booted - You can close hamidashi now", поздравляю, вы только что успешно взломали Свитч 2!  
-Закрывайте игру, переходим в раздел Вики "Использование"
+1. If it says "KaiHEN booted - You can close hamidashi now", congratulations, you have just successfully hacked the Switch 2!  
+Close the game, proceed to the Wiki section "Usage"
 
 <br>
 
@@ -625,12 +626,12 @@
 
 
 ## Jinki Resurrection
-- Игра на движке Artemis - быстрый и надёжный взлом
+- A game on the Artemis engine - fast and reliable hacking
 
-    - Можно использовать картридж/Mig Switch
-    - Взлом доступен только при наличии подготовленного сохранения:
-        - Перенесённого заранее через "Nintendo Switch Online"
-        - Установленного через JKSV-NX2 на уже прошитом Свитч 2
+    - You can use a cartridge/Mig Switch
+    - Hacking is available only with a prepared save:
+        - Transferred beforehand via "Nintendo Switch Online"
+        - Installed via JKSV-NX2 on an already hacked Switch 2
 
 <br>
 
@@ -638,21 +639,21 @@
 
 
 <details>
-<summary>Перенос сохранения с эксплоитом</summary>
+<summary>Transferring the save with the exploit</summary>
 <br>
 
-- Только для взломанного Свитч 2
+- Only for a hacked Switch 2
 
 <br>
 
-1. Скачиваем хоумбрю [JKSV-NS2-X.X.X.nro](https://github.com/Aster145/JKSV-NS2/releases/latest) и помещаем по пути /switch/JKSV-NS2/ на MicroSD вашего Свитч 2  
-(Уже есть в составе [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/))
-1. Скачиваем архив [Jinkies.zip](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/Jinkies.zip) и помещаем по пути /JKSV/0100C0501396E000/ на MicroSD вашего Свитч 2  
-1. Запускаем на Свитч 2 игру Jinki Resurrection для создания сохранения на профиле
-1. Закрываем игру, заходим в HB Menu (R+Игра), запускаем JKSV-NS2
-1. Выбираем профиль на который хотим установить сохранение с эксплоитом
-1. Выбираем иконку Jinki Resurrection - (A) - Jinkies.zip - (Y) - зажать (A)
-1. Сохранение с эксплоитом установлено, переходим к "Активации эксплоита"
+1. Download the homebrew [JKSV-NS2-X.X.X.nro](https://github.com/Aster145/JKSV-NS2/releases/latest) and place it at the path /switch/JKSV-NS2/ on the MicroSD of your Switch 2  
+(Already included in [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/))
+1. Download the [Jinkies.zip](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/Jinkies.zip) archive and place it at the path /JKSV/0100C0501396E000/ on the MicroSD of your Switch 2  
+1. Launch the game Jinki Resurrection on the Switch 2 to create a save on the profile
+1. Close the game, go to HB Menu (R+Game), launch JKSV-NS2
+1. Select the profile onto which we want to install the save with the exploit
+1. Select the Jinki Resurrection icon - (A) - Jinkies.zip - (Y) - hold (A)
+1. The save with the exploit is installed, proceed to "Exploit activation"
 
 <br>
 
@@ -664,20 +665,20 @@
 
 
 <details>
-<summary>Установка эксплоита через ПК</summary>
+<summary>Installing the exploit via PC</summary>
 <br>
 
-1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
-(Или качаем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
-1. Скачиваем репозиторий [Jinkies](https://github.com/cpypwn/Jinkies) - (Code - Download ZIP) и распаковываем в удобном месте
-1. Запускаем на Свитч 2 игру Jinki Resurrection, нажимаем (Y)
-1. Заходим в папку Jinkies-main, открываем терминал (Shift + ПКМ - Открыть в Терминале)
-1. Вводим команду, IPv4 вашего Switch 2 можно посмотреть в настройках - интернет на консоли
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) build and unpack the contents of the archive to the MicroSD of your Switch 2  
+(Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Download the [Jinkies](https://github.com/cpypwn/Jinkies) repository - (Code - Download ZIP) and unpack it to a convenient location
+1. Launch the game Jinki Resurrection on the Switch 2, press (Y)
+1. Go into the Jinkies-main folder, open the terminal (Shift + RMB - Open in Terminal)
+1. Enter the command, the IPv4 of your Switch 2 can be viewed in settings - internet on the console
 
     ```sh
     node tools/upload-semi-untethered.cjs --host <SWITCH_2_IP>
     ```
-1. Закрываем игру, и переходим к "Активации эксплоита"
+1. Close the game, and proceed to "Exploit activation"
 
 <br>
 
@@ -689,19 +690,19 @@
 
 
 <details>
-<summary>Активация эксплоита Jinkies</summary>
+<summary>Jinkies exploit activation</summary>
 <br>
 
-1. Переводим консоль в "Режим полёта" и перезагружаемся хард-ребутом
-1. Запускаем Jinki Resurrection через профиль, в который устанавливали сохранение с эксплоитом
-1. Нажимаем (A), начнётся процесс взлома:
+1. Put the console into "Airplane mode" and reboot with a hard reboot
+1. Launch Jinki Resurrection through the profile into which you installed the save with the exploit
+1. Press (A), the hacking process will begin:
 
-   - Программа совершит 10 "ранов" - попыток взлома
-   - Если ни одной успешной не было, хард ребутим консоль, и пробуем снова
-   - Убедитесь, что вы поставили сохранение Jinkies в отдельный, пустой профиль только для активации эксплоита
+   - The program will perform 10 "runs" - hacking attempts
+   - If none were successful, hard reboot the console, and try again
+   - Make sure you put the Jinkies save into a separate, empty profile only for exploit activation
 
-1. Если вам напишет "KaiHEN booted - You can close jinki now", поздравляю, вы только что успешно взломали Свитч 2!  
-Закрывайте игру, переходим в раздел Вики "Использование"
+1. If it says "KaiHEN booted - You can close jinki now", congratulations, you have just successfully hacked the Switch 2!  
+Close the game, proceed to the Wiki section "Usage"
 
 <br>
 
@@ -712,5 +713,5 @@
 
 <br>
 
-### Итог
-**Если вы смогли успешно взломать свой Свитч 2 - переходим в раздел <big>Использование Прошитого Свитч 2</big> (Пока не написан)**
+### Summary
+**If you managed to successfully hack your Switch 2 - proceed to the section <big>Using a Hacked Switch 2</big> (Not written yet)**
