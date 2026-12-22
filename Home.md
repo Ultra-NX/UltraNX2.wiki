@@ -2,7 +2,7 @@
 
 **WORK IN PROGRESS - В ПРОЦЕССЕ РАБОТЫ!**
 
-### <big><big>**[English Wiki](https://github.com/Ultra-NX/UltraNX2/wiki/EN-Home)**</big></big>
+### <big><big>**[English Wiki](https://github.com/Ultra-NX/UltraNX2/wiki/Home-EN)**</big></big>
 
 <br>
 
