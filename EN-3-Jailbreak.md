@@ -33,7 +33,7 @@ This way it triggers more reliably, and you won't overwrite it using different h
 - The hack triggers noticeably more often if you have a Civ7 cartridge instead of Mig Switch, and if you have a MicroSD Express instead of a regular one
 
     - You can use a cartridge/Mig Switch
-    - The game is on the "Blacklist" (SuperNAG) - if the console has been connected to the internet after 10.11.26, this method is closed for you
+    - The game is on the "Blacklist" (SuperNAG) - if the console has been connected to the internet after 10.OCT.26, this method is closed for you
         - On an already hacked console, you can clear the "Blacklist" (SuperNAG)
 
 <br>
@@ -42,7 +42,7 @@ This way it triggers more reliably, and you won't overwrite it using different h
 <summary>Installing the exploit via a hacked Switch 1</summary>
 <br>
 
-1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) build and unpack the contents of the archive to the MicroSD of your Switch 2  
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2  
 (Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
 1. Download the homebrew [Civ-Autoloader-S1](https://github.com/SeanHeuc/Civ-Autoloader/releases/latest/) and put it on the hacked Switch 1, in the /switch folder 
 1. Launch the cartridge/Mig Switch with Civilization VII on the Switch 2, go to network play - wireless - RS (Press the right stick) - (+) (plus button)
@@ -65,7 +65,7 @@ This way it triggers more reliably, and you won't overwrite it using different h
 <br>
 
 
-1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) build and unpack the contents of the archive to the MicroSD of your Switch 2.  
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2.  
 (Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
 1. Download the archive with the firmware for ESP32-S3 [Civ-Autoloader-esp32](https://github.com/SeanHeuc/Civ-Autoloader/releases/latest/) and unpack it to a convenient location
 1. Place your "prod.keys" file into this folder with the firmware for ESP32-S3  
@@ -104,7 +104,7 @@ This way it triggers more reliably, and you won't overwrite it using different h
 
 <br>
 
-1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) build and unpack the contents of the archive to the MicroSD of your Switch 2  
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2  
 (Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
 1. If you don't have a sudo password set - set it with the passwd command in the terminal (the entered characters will be invisible, don't make a mistake, resetting the password will be very difficult)
 
@@ -145,7 +145,7 @@ This way it triggers more reliably, and you won't overwrite it using different h
 <summary>Civ-Autoinstaller exploit activation</summary>
 <br>
 
-1. Put the console into "Airplane mode" and reboot with a hard reboot
+1. Put the console into "Airplane mode" and perform a hard reboot (hold the Power button)
 1. Launch Civilization VII through the profile into which you installed the save with the exploit
 1. Press "Load Game", the hacking process will begin:
 
@@ -170,8 +170,8 @@ Close the game, proceed to the Wiki section "Usage"
 - If SB4 works for you - you don't have SuperNAG, and you'd better buy Civ7/Mig Switch
 - It is advisable to hack via SB4 if you already have other entry points (games) without a transferred save, and after hacking via SB4 - you can transfer the save with the exploit to these games using JKSV-NS2
 
-    - Digital Only - if you didn't download it beforehand, before 10.11.26, this method is closed for you
-    - The game is on the "Blacklist" (SuperNAG) - if the console has been connected to the internet after 10.11.26, this method is closed for you
+    - Digital Only - if you didn't download it beforehand, before 10.OCT.26, this method is closed for you
+    - The game is on the "Blacklist" (SuperNAG) - if the console has been connected to the internet after 10.OCT.26, this method is closed for you
     - On an already hacked console, you can clear the "Blacklist" (SuperNAG)
 
 <br>
@@ -187,7 +187,7 @@ Close the game, proceed to the Wiki section "Usage"
 
 <br>
 
-1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) build and unpack the contents of the archive to the MicroSD of your Switch 2  
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2  
 (Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
 1. Download the [ns2jb-main](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/ns2jb-main.zip) archive and unpack it to a convenient location
 1. From the Ultra archive, take the "kaihen" folder and place it into the "ns2jb-main" folder  
@@ -273,7 +273,7 @@ Close the game, proceed to the Wiki section "Usage"
 
 <br>
 
-1. Turn off "Airplane mode" and reboot with a hard reboot
+1. Turn off "Airplane mode" and perform a hard reboot (hold the Power button)
 1. Launch SmileBASIC 4 through the profile into which you installed bootstrap.bas
 1. Go to the HB Menu on the hacked Switch 1 via R+Game - open NXHID KVM, connect with a type-c - type-c cable to the Switch 2 (into the bottom port)
 1. Open <SWITCH_1_IP>:8080 in the browser, specified in the nxhid-kvm.nro program as Web UI
@@ -383,7 +383,7 @@ Close the game, proceed to the Wiki section "Usage"
 
 - Installing MCSwitchFS-kaiHEN:
 
-    1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) build and unpack the contents of the archive to the MicroSD of your Switch 2
+    1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2
        - Or take the files from the MCSwitchFS-kaiHEN downloaded below
     1. Download the [MCSwitchFS-kaiHEN-vX.X.X.zip](https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/latest/) archive and unpack it to a convenient location
     1. Launch the game Minecraft Bedrock on the Switch 2, press "Play". If it gives an error or freezes - restart the game and try again
@@ -425,7 +425,7 @@ Close the game, proceed to the Wiki section "Usage"
 <summary>MCSwitchFS-kaiHEN exploit activation</summary>
 <br>
 
-1. Put the console into "Airplane mode" and reboot with a hard reboot
+1. Put the console into "Airplane mode" and perform a hard reboot (hold the Power button)
 1. Launch Minecraft Bedrock through the profile into which you installed the exploit
 1. Press "Play", the hacking process will begin:
 
@@ -448,7 +448,7 @@ Close the game, proceed to the Wiki section "Usage"
 ## SeedSow Lullaby
 - A game on the Artemis engine - fast and reliable hacking
 
-    - Digital Only - if you didn't download it beforehand, before 10.11.26, this method is closed for you
+    - Digital Only - if you didn't download it beforehand, before 10.OCT.26, this method is closed for you
     - Hacking is available only with a prepared save:
         - Transferred beforehand via "Nintendo Switch Online"
         - Installed via JKSV-NX2 on an already hacked Switch 2
@@ -489,7 +489,7 @@ Close the game, proceed to the Wiki section "Usage"
 <summary>Installing the exploit via PC</summary>
 <br>
 
-1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) build and unpack the contents of the archive to the MicroSD of your Switch 2  
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2  
 (Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
 1. Download the [seedsow-semi-untethered](https://gitlab.com/rushinz/seedsow-semi-untethered) repository - (Code - Download ZIP) and unpack it to a convenient location
 1. Launch the game SeedSow Lullaby on the Switch 2, press (Y)
@@ -514,7 +514,7 @@ Close the game, proceed to the Wiki section "Usage"
 <summary>seedsow-semi-untethered exploit activation</summary>
 <br>
 
-1. Put the console into "Airplane mode" and reboot with a hard reboot
+1. Put the console into "Airplane mode" and perform a hard reboot (hold the Power button)
 1. Launch SeedSow Lullaby through the profile into which you installed the save with the exploit
 1. Press (A), the hacking process will begin:
 
@@ -538,7 +538,7 @@ Close the game, proceed to the Wiki section "Usage"
 ## Hamidashi Creative
 - A game on the Artemis engine - fast and reliable hacking
 
-    - Digital Only - if you didn't download it beforehand, before 10.11.26, this method is closed for you
+    - Digital Only - if you didn't download it beforehand, before 10.OCT.26, this method is closed for you
     - Hacking is available only with a prepared save:
         - Transferred beforehand via "Nintendo Switch Online"
         - Installed via JKSV-NX2 on an already hacked Switch 2
@@ -579,7 +579,7 @@ Close the game, proceed to the Wiki section "Usage"
 <summary>Installing the exploit via PC</summary>
 <br>
 
-1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) build and unpack the contents of the archive to the MicroSD of your Switch 2  
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2  
 (Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
 1. Download the [hamidashi-semi-untethered](https://github.com/leanne-purple/hamidashi-semi-untethered) repository - (Code - Download ZIP) and unpack it to a convenient location
 1. Launch the game Hamidashi Creative on the Switch 2, press (Y)
@@ -604,7 +604,7 @@ Close the game, proceed to the Wiki section "Usage"
 <summary>hamidashi-semi-untethered exploit activation</summary>
 <br>
 
-1. Put the console into "Airplane mode" and reboot with a hard reboot
+1. Put the console into "Airplane mode" and perform a hard reboot
 1. Launch Hamidashi Creative through the profile into which you installed the save with the exploit
 1. Press (A), the hacking process will begin:
 
@@ -668,7 +668,7 @@ Close the game, proceed to the Wiki section "Usage"
 <summary>Installing the exploit via PC</summary>
 <br>
 
-1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) build and unpack the contents of the archive to the MicroSD of your Switch 2  
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2  
 (Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
 1. Download the [Jinkies](https://github.com/cpypwn/Jinkies) repository - (Code - Download ZIP) and unpack it to a convenient location
 1. Launch the game Jinki Resurrection on the Switch 2, press (Y)
@@ -693,7 +693,7 @@ Close the game, proceed to the Wiki section "Usage"
 <summary>Jinkies exploit activation</summary>
 <br>
 
-1. Put the console into "Airplane mode" and reboot with a hard reboot
+1. Put the console into "Airplane mode" and perform a hard reboot (hold the Power button)
 1. Launch Jinki Resurrection through the profile into which you installed the save with the exploit
 1. Press (A), the hacking process will begin:
 
