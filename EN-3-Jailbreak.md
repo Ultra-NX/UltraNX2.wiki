@@ -364,16 +364,20 @@ Close the game, proceed to the Wiki section "Usage"
 
 - Installing BedROP:
 
-    1. Open the terminal (WIN+X - Terminal), enter the command to log into the NSO account, and then - to get the friends list. Copy the NSA ID of any friend
+    1. Open the terminal (WIN+X - Terminal), enter the command to log into the NSO account
         - You may need to enable VPN to log in/get the friends list
 
         ```sh
         npx nxapi@next nso auth
+        ```
+    1. Next, enter the command to get the friends list. Copy the NSA ID of any friend
+
+        ```sh
         npx nxapi@next nso friends
         ```
     1. Download the homebrew [bedropLND-nx1](https://github.com/xiangpenpendexiaoye/bedropLND-nx1/releases/latest/) and put it on the hacked Switch 1, in the /switch/bedropLND-nx1/ folder
     1. Create a config.ini file on the Switch 1 in the /switch/bedropLND-nx1/ folder with the line "nsa_id=<Friend_NSA_ID>", substitute your friend's ID
-    1. On the Switch 1, open the HB Menu via R+Album - launch bedropLND-nx1
+    1. On the Switch 1, open the HB Menu via R+Album - launch bedropLND-nx1 homebrew
     1. Launch the cartridge/Mig Switch with Minecraft Bedrock on the Switch 2, press down and select "More options", press (Y) to switch to local play
     1. Press "Start" and select the BedROP world that appears
     1. The transfer of the resource pack with the exploit should begin, wait for it to enter the server, and exit it to the game menu
