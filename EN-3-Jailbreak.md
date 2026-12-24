@@ -42,8 +42,8 @@ This way it triggers more reliably, and you won't overwrite it using different h
 <summary>Installing the exploit via a hacked Switch 1</summary>
 <br>
 
-1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2  
-(Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2
+    - Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest)
 1. Download the homebrew [Civ-Autoloader-S1](https://github.com/SeanHeuc/Civ-Autoloader/releases/latest/) and put it on the hacked Switch 1, in the /switch folder 
 1. Launch the cartridge/Mig Switch with Civilization VII on the Switch 2, go to network play - wireless - RS (Press the right stick) - (+) (plus button)
 1. Go to the HB Menu on the hacked Switch 1 via R+Album - open Civ-Autoloader-S1, press "R"
@@ -65,12 +65,12 @@ This way it triggers more reliably, and you won't overwrite it using different h
 <br>
 
 
-1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2.  
-(Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
-1. Download the archive with the firmware for ESP32-S3 [Civ-Autoloader-esp32](https://github.com/SeanHeuc/Civ-Autoloader/releases/latest/) and unpack it to a convenient location
-1. Place your "prod.keys" file into this folder with the firmware for ESP32-S3  
-(if you download it from the internet - the Nintendo ninjas will punish you)
-1. Connect the ESP32-S3 via USB to the PC
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2.
+    - Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest)
+1. Download the archive with the firmware for ESP32-S3 [Civ-Autoloader-esp32](https://github.com/SeanHeuc/Civ-Autoloader/releases/latest/) and unpack the folder from it to a convenient location
+1. Place your "prod.keys" file into this folder with the firmware for ESP32-S3
+    - If you download it from the internet - the Nintendo ninjas will punish you
+1. Find the port labeled COM on the ESP32-S3 board, hold down the BOOT button on the board and connect it via USB to the PC
 1. Go into the folder with the firmware for ESP32-S3, press shift + RMB on an empty space - open in terminal
 1. Enter two commands in sequence
 
@@ -85,7 +85,7 @@ This way it triggers more reliably, and you won't overwrite it using different h
     ```
 1. Launch the cartridge/Mig Switch with Civilization VII on the Switch 2, having selected a separate profile for the exploit
 1. Go to network play - wireless - RS (Press the right stick) - (+) (plus button)
-1. With power connected to the ESP32-S3 (you don't have to disconnect it from the PC after flashing above), press the button on the board
+1. With power connected to the ESP32-S3 (you don't have to disconnect it from the PC after flashing above), press the BOOT button on the board
 1. The transfer of the save with the exploit should begin, wait for the "Install finished" message, and proceed to "Exploit activation"
 
 <br>
@@ -104,8 +104,8 @@ This way it triggers more reliably, and you won't overwrite it using different h
 
 <br>
 
-1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2  
-(Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2
+    - Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest)
 1. If you don't have a sudo password set - set it with the passwd command in the terminal (the entered characters will be invisible, don't make a mistake, resetting the password will be very difficult)
 
 1. Download the Civ-Autoloader repository, and install the environment
@@ -120,8 +120,8 @@ This way it triggers more reliably, and you won't overwrite it using different h
     npm install
     ```
 
-1. Place your "prod.keys" file into the folder: ~/Civ-Autoloader/packages/installer/linux/  
-(if you download it from the internet - the Nintendo ninjas will punish you)
+1. Place your "prod.keys" file into the folder: ~/Civ-Autoloader/packages/installer/linux/
+    - If you download it from the internet - the Nintendo ninjas will punish you
 1. Launch the cartridge/Mig Switch with Civilization VII on the Switch 2, having selected a separate profile for the exploit
 1. Go to network play - wireless - RS (Press the right stick) - (+)
 1. Enter the commands
@@ -187,13 +187,14 @@ Close the game, proceed to the Wiki section "Usage"
 
 <br>
 
-1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2  
-(Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
-1. Download the [ns2jb-main](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/ns2jb-main.zip) archive and unpack it to a convenient location
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2
+    - Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest)
+1. Download the [ns2jb](https://gitlab.com/so1anum/ns2jb) repository - (Code - Download ZIP) and unpack it to a convenient location
 1. From the Ultra archive, take the "kaihen" folder and place it into the "ns2jb-main" folder  
 (Or from the kaiHEN you downloaded)
-1. Download the homebrew [nxhid-kvm.nro](https://github.com/jancrtl/nxhid-kvm/releases/latest/) and put it on the hacked Switch 1, in the /switch folder, also download the [nxhid-kvm-x.x.x.zip](https://github.com/jancrtl/nxhid-kvm/releases/latest/) archive from there, create a folder nxhid-kvm in a convenient location and unpack the archive into it
-1. Copy the bootstrap.bas file from the ns2jb folder into the nxhid-kvm folder
+1. Download the homebrew [nxhid-kvm.nro](https://github.com/jancrtl/nxhid-kvm/releases/latest/) and put it on the hacked Switch 1, in the /switch folder
+1. Download the [nxhid-kvm-x.x.x.zip](https://github.com/jancrtl/nxhid-kvm/releases/latest/) archive from there as well, create a folder nxhid-kvm in a convenient location and unpack the archive into it
+1. Copy the bootstrap.bas file from the ns2jb-main folder into the nxhid-kvm folder
 1. Launch the game SmileBASIC 4 on the Switch 2, press "Make new program" - (X)
 1. Go to the HB Menu on the hacked Switch 1 via R+Game - open NXHID KVM, connect with a type-c - type-c cable to the Switch 2 (into the bottom port)
 1. Go into the nxhid-kvm folder, press shift + RMB on an empty space - open in terminal
@@ -241,34 +242,55 @@ Close the game, proceed to the Wiki section "Usage"
 <summary>Installing the exploit via ESP32-S3</summary>
 <br>
 
-**WORK IN PROGRESS!**
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2
+    - Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest)
+1. Download the [ns2jb](https://gitlab.com/so1anum/ns2jb) repository - (Code - Download ZIP) and unpack it to a convenient location
+1. From the Ultra archive, take the "kaihen" folder and place it into the "ns2jb-main" folder  
+(Or from the kaiHEN you downloaded)
+1. Download the file [esp32_typer_vX.XX_FULL_flash_at_0x0.bin](https://github.com/poorDevMan/ESP32_S3_Typer/releases)
+1. Find the port labeled COM on the ESP32-S3 board, hold down the BOOT button on the board and connect it via USB to the PC
+1. Flash the esp32_typer_vX.XX_FULL_flash_at_0x0.bin into the ESP32-S3 via the web flasher https://adafruit.github.io/Adafruit_WebSerial_ESPTool/
+
+    - In the top right, press "Connect", after pressing a window with the device "USB Single Serial (COM3)" will pop up, select it, connect
+    - Press "Choose a file…", select the downloaded .bin, press "Program"
+1. Disconnect the cable from the ESP32-S3 and connect it again
+1. Connect from the PC to the new Wifi hotspot - "ESP32_Typer", password "12345678", open the page "http://192.168.4.1" in the browser
+1. On the opened page, select our home Wifi network, enter the password, and reconnect the PC back to the home Wifi
+1. Go to the page "http://esptype.local", a window with a command input field should open
+1. Launch the game SmileBASIC 4 on the Switch 2, skip all windows with the (B) button, go to "Settings", disable "CapsLock on USB Keyboard" and after returning back press "Make new program" - (X)
+1. On the web page, press the BOOTSTRAP command button - the input of bootstrap.bas should begin, wait until the input stops - press (X)
+1. On the web page, insert the save command into the command input field - "Send + Enter"
+
+    - If you have the full version
+
+        ```sh
+        SAVE "TXT:NS2",0
+        ```
+
+    - If you have the Demo
+
+        ```sh
+        PRGEDIT 0:C$="":FOR I=0 TO PRGSIZE(0)-1:C$=C$+PRGGET$() :NEXT:SAVEV "TXT:NS2",C$
+        ```
+
+1. A file save window should pop up; if it didn't appear, and there was only a sound - press the up arrow, and confirm the input again with (A)
+1. Close the game, and proceed to "Exploit activation"
+
 
 <br>
 
 </details>
 
-
-
-
-<details>
-<summary>Installing the exploit via Linux</summary>
-<br>
-
-**WORK IN PROGRESS!**
-
-<br>
-
-</details>
-
 <br>
 
 
 
 
 <details>
-<summary>ns2jb exploit activation</summary>
+<summary>ns2jb exploit activation via a hacked Switch 1</summary>
 <br>
 
+- Requires [Node.js](https://nodejs.org/en/download)
 - Requires a local network/wifi - without internet access
 
 <br>
@@ -292,6 +314,47 @@ Close the game, proceed to the Wiki section "Usage"
 1. Go into the ns2jb-main folder, press shift + RMB on an empty space - open in terminal
 1. Enter the command, and select the IP of your Switch 2
   
+    ```sh
+    node hen.cjs --dir ./kaihen/bin/
+    ```
+
+1. Now wait. If the hacking process stops at 2/4 or 3/4 - hard reboot the console and start activation again
+1. If the process reached 4/4 and completed successfully - congratulations, you have just successfully hacked the Switch 2!  
+Close the game, proceed to the Wiki section "Usage"
+
+<br>
+
+</details>
+
+
+
+
+<details>
+<summary>ns2jb exploit activation via ESP32-S3</summary>
+<br>
+
+- Requires [Node.js](https://nodejs.org/en/download)
+- Requires a local network/wifi - without internet access
+
+<br>
+
+1. Turn off "Airplane mode" and perform a hard reboot (hold the Power button)
+1. Launch SmileBASIC 4 through the profile into which you installed bootstrap.bas
+1. Connect the ESP32-S3 with a type-c - type-c cable to the Switch 2 (into the bottom port) (via the USB port)
+1. Go to the page "http://esptype.local", a window with a command input field should open
+1. On the web page, press the "LOAD", "RUN", and "REMOVE" commands in sequence
+    - After entering "REMOVE" you should get "The Out of memory", if it says something else - you need to reinstall bootstrap.bas
+- The IPv4 of your Switch 2 can be viewed in settings - internet on the console
+1. On the web page, insert the command into the command input field - "Send + Enter"
+    - The IPv4 of your Switch 2 can be viewed in settings - internet on the console
+
+    ```sh
+    V=START(39380,SWITCH_2_IP)
+    ```
+
+1. Go into the ns2jb-main folder, press shift + RMB on an empty space - open in terminal
+1. Enter the command, and select the IP of your Switch 2
+
     ```sh
     node hen.cjs --dir ./kaihen/bin/
     ```
@@ -358,7 +421,6 @@ Close the game, proceed to the Wiki section "Usage"
 - Game version 1.26.62 is required
    - On both consoles - select the game on the home screen - (+) - Software update - Match user versions nearby - Next - Create/Join a group - Start data exchange
 - Requires [Node.js](https://nodejs.org/en/download)
-- Requires a local network/wifi - without internet access
 
 <br>
 
@@ -370,6 +432,7 @@ Close the game, proceed to the Wiki section "Usage"
         ```sh
         npx nxapi@next nso auth
         ```
+    1. Ctrl+click the link that appears in the Terminal, the NSO account selection page will open, right-click "Select this person" - "Copy link address", paste it into the Terminal
     1. Next, enter the command to get the friends list. Copy the NSA ID of any friend
 
         ```sh
@@ -377,7 +440,7 @@ Close the game, proceed to the Wiki section "Usage"
         ```
     1. Download the homebrew [bedropLND-nx1](https://github.com/xiangpenpendexiaoye/bedropLND-nx1/releases/latest/) and put it on the hacked Switch 1, in the /switch/bedropLND-nx1/ folder
     1. Create a config.ini file on the Switch 1 in the /switch/bedropLND-nx1/ folder with the line "nsa_id=<Friend_NSA_ID>", substitute your friend's ID
-    1. On the Switch 1, open the HB Menu via R+Album - launch bedropLND-nx1 homebrew
+    1. On the Switch 1, open the HB Menu via R+Album - launch the bedropLND-nx1 homebrew
     1. Launch the cartridge/Mig Switch with Minecraft Bedrock on the Switch 2, press down and select "More options", press (Y) to switch to local play
     1. Press "Start" and select the BedROP world that appears
     1. The transfer of the resource pack with the exploit should begin, wait for it to enter the server, and exit it to the game menu
@@ -406,14 +469,57 @@ Close the game, proceed to the Wiki section "Usage"
 
 
 <details>
-<summary>Installing the exploit via Linux</summary>
+<summary>Installing the exploit via WIN + ESP32-S3</summary>
 <br>
 
-- A full-fledged Linux with a Wifi module is required. WSL under Windows will not work due to restrictions on low-level Wi-Fi access.
+- Game version 1.26.62 is required
+   - On both consoles - select the game on the home screen - (+) - Software update - Match user versions nearby - Next - Create/Join a group - Start data exchange
+- Requires [Node.js](https://nodejs.org/en/download)
 
 <br>
 
-**WORK IN PROGRESS!**
+- Installing BedROP:
+
+    1. Open the terminal (WIN+X - Terminal), enter the command to log into the NSO account
+        - You may need to enable VPN to log in/get the friends list
+
+        ```sh
+        npx nxapi@next nso auth
+        ```
+    1. Ctrl+click the link that appears in the Terminal, the NSO account selection page will open, right-click "Select this person" - "Copy link address", paste it into the Terminal
+    1. Next, enter the command to get the friends list. Copy the NSA ID of any friend
+
+        ```sh
+        npx nxapi@next nso friends
+        ```
+    1. Download the [bedropldn-windows-esp32](https://github.com/kazumogux/bedropldn-windows-esp32/releases/latest/) archive and unpack it to a convenient location
+    1. Open the bedropldn-windows-esp32 folder and run bedrop-ldn-host.exe
+    1. Press "Download required files"
+    1. Find the port labeled COM on the ESP32-S3 board, hold down the BOOT button on the board and connect it via USB to the PC
+    1. Next to the "ESP32 port" field, press Refresh, insert your prod.keys and the friend ID obtained above into the other fields
+        - If you download prod.keys from the internet - the Nintendo ninjas will punish you
+    1. Press "Flash frimware", if it gives "error" - try reconnecting the ESP32-S3 with "BOOT" held down once more, and press Refresh in the "ESP32 port" field
+    1. Reconnect the ESP32-S3 via the other port - labeled USB, and press "Start hosting" in the program
+        - A green "Hosting" status should appear, if instead a red "Error" status appears - reconnect the ESP32-S3 once more
+    1. Launch the cartridge/Mig Switch with Minecraft Bedrock on the Switch 2, press down and select "More options", press (Y) to switch to local play
+    1. Press "Start" and select the BedROP world that appears
+    1. The transfer of the resource pack with the exploit should begin, wait for it to enter the server, and exit it to the game menu
+    1. BedROP installation will occur, close the game and proceed to installing MCSwitchFS-kaiHEN
+
+<br>
+
+- Installing MCSwitchFS-kaiHEN:
+
+    1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2
+       - Or take the files from the MCSwitchFS-kaiHEN downloaded below
+    1. Download the [MCSwitchFS-kaiHEN-vX.X.X.zip](https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/latest/) archive and unpack it to a convenient location
+    1. Launch the game Minecraft Bedrock on the Switch 2, press "Play". If it gives an error or freezes - restart the game and try again
+    1. Enter the command, the IPv4 of your Switch 2 will be written on the screen
+
+        ```sh
+        node persist/persist-send.mjs <SWITCH_2_IP>
+        ```
+    1. The save with the exploit is installed, proceed to "Exploit activation"
 
 <br>
 
@@ -493,8 +599,8 @@ Close the game, proceed to the Wiki section "Usage"
 <summary>Installing the exploit via PC</summary>
 <br>
 
-1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2  
-(Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2
+    - Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest)
 1. Download the [seedsow-semi-untethered](https://gitlab.com/rushinz/seedsow-semi-untethered) repository - (Code - Download ZIP) and unpack it to a convenient location
 1. Launch the game SeedSow Lullaby on the Switch 2, press (Y)
 1. Go into the seedsow-semi-untethered-main folder, open the terminal (Shift + RMB - Open in Terminal)
@@ -583,8 +689,8 @@ Close the game, proceed to the Wiki section "Usage"
 <summary>Installing the exploit via PC</summary>
 <br>
 
-1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2  
-(Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2
+    - Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest)
 1. Download the [hamidashi-semi-untethered](https://github.com/leanne-purple/hamidashi-semi-untethered) repository - (Code - Download ZIP) and unpack it to a convenient location
 1. Launch the game Hamidashi Creative on the Switch 2, press (Y)
 1. Go into the hamidashi-semi-untethered-main folder, open the terminal (Shift + RMB - Open in Terminal)
@@ -608,7 +714,7 @@ Close the game, proceed to the Wiki section "Usage"
 <summary>hamidashi-semi-untethered exploit activation</summary>
 <br>
 
-1. Put the console into "Airplane mode" and perform a hard reboot
+1. Put the console into "Airplane mode" and perform a hard reboot (hold the Power button)
 1. Launch Hamidashi Creative through the profile into which you installed the save with the exploit
 1. Press (A), the hacking process will begin:
 
@@ -672,8 +778,8 @@ Close the game, proceed to the Wiki section "Usage"
 <summary>Installing the exploit via PC</summary>
 <br>
 
-1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2  
-(Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2
+    - Or download [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest)
 1. Download the [Jinkies](https://github.com/cpypwn/Jinkies) repository - (Code - Download ZIP) and unpack it to a convenient location
 1. Launch the game Jinki Resurrection on the Switch 2, press (Y)
 1. Go into the Jinkies-main folder, open the terminal (Shift + RMB - Open in Terminal)

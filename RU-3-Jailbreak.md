@@ -41,8 +41,8 @@
 <summary>Установка эксплоита через прошитый Switch 1</summary>
 <br>
 
-1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
-(Или качаем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2
+    - Или скачиваем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest)
 1. Скачиваем хоумбрю [Civ-Autoloader-S1](https://github.com/SeanHeuc/Civ-Autoloader/releases/latest/) и закидываем на прошитый Свитч 1, в папку /switch 
 1. Запускаем на Свитч 2 картридж/Mig Switch с Civilization VII, заходим в сетевую игру - беспроводная - RS (Нажатие на правый стик) - (+) (кнопка плюс)
 1. Заходим в ХБ Меню на прошитом Свитч 1 через R+Альбом - открываем Civ-Autoloader-S1, нажимаем "R"
@@ -64,8 +64,8 @@
 <br>
 
 
-1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2.  
-(Или качаем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2.
+    - Или скачиваем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest)
 1. Скачиваем архив с прошивкой для ESP32-S3 [Civ-Autoloader-esp32](https://github.com/SeanHeuc/Civ-Autoloader/releases/latest/) и распаковываем папку из него в удобное место
 1. Помещаем ваш файл "prod.keys" в эту папку с прошивкой для ESP32-S3
     - Если вы скачаете его из интернета - ниндзя Нинтендо вас накажут
@@ -103,8 +103,8 @@
 
 <br>
 
-1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
-(Или качаем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2
+    - Или скачиваем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest)
 1. Если у вас не стоит пароль sudo - задайте его командой passwd в терминале (вводимые символы будут невидимыми, не ошибайтесь, сбросить пароль будет очень сложно)
 
 1. Скачиваем репозиторий Civ-Autoloader, и устанавливаем окружение
@@ -186,8 +186,8 @@
 
 <br>
 
-1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
-(Или качаем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2
+    - Или скачиваем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest)
 1. Скачиваем репозиторий [ns2jb](https://gitlab.com/so1anum/ns2jb) - (Code - Download ZIP) и распаковываем в удобном месте
 1. Из архива с Ультрой достаньте папку "kaihen" и поместите в папку "ns2jb-main"  
 (Или из скачанного вами kaiHEN)
@@ -241,8 +241,8 @@
 <summary>Установка эксплоита через ESP32-S3</summary>
 <br>
 
-1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
-(Или качаем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2
+    - Или скачиваем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest)
 1. Скачиваем репозиторий [ns2jb](https://gitlab.com/so1anum/ns2jb) - (Code - Download ZIP) и распаковываем в удобном месте
 1. Из архива с Ультрой достаньте папку "kaihen" и поместите в папку "ns2jb-main"  
 (Или из скачанного вами kaiHEN)
@@ -286,7 +286,7 @@
 
 
 <details>
-<summary>Активация эксплоита ns2jb через шитый Свитч 1</summary>
+<summary>Активация эксплоита ns2jb через прошитый Свитч 1</summary>
 <br>
 
 - Требуется [Node.js](https://nodejs.org/en/download)
@@ -598,8 +598,8 @@
 <summary>Установка эксплоита через ПК</summary>
 <br>
 
-1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
-(Или качаем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2
+    - Или скачиваем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest)
 1. Скачиваем репозиторий [seedsow-semi-untethered](https://gitlab.com/rushinz/seedsow-semi-untethered) - (Code - Download ZIP) и распаковываем в удобном месте
 1. Запускаем на Свитч 2 игру SeedSow Lullaby, нажимаем (Y)
 1. Заходим в папку seedsow-semi-untethered-main, открываем терминал (Shift + ПКМ - Открыть в Терминале)
@@ -688,8 +688,8 @@
 <summary>Установка эксплоита через ПК</summary>
 <br>
 
-1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
-(Или качаем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2
+    - Или скачиваем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest)
 1. Скачиваем репозиторий [hamidashi-semi-untethered](https://github.com/leanne-purple/hamidashi-semi-untethered) - (Code - Download ZIP) и распаковываем в удобном месте
 1. Запускаем на Свитч 2 игру Hamidashi Creative, нажимаем (Y)
 1. Заходим в папку hamidashi-semi-untethered-main, открываем терминал (Shift + ПКМ - Открыть в Терминале)
@@ -777,8 +777,8 @@
 <summary>Установка эксплоита через ПК</summary>
 <br>
 
-1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2  
-(Или качаем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest))
+1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2
+    - Или скачиваем [kaiHEN](https://github.com/SeanHeuc/kaihen/releases/latest)
 1. Скачиваем репозиторий [Jinkies](https://github.com/cpypwn/Jinkies) - (Code - Download ZIP) и распаковываем в удобном месте
 1. Запускаем на Свитч 2 игру Jinki Resurrection, нажимаем (Y)
 1. Заходим в папку Jinkies-main, открываем терминал (Shift + ПКМ - Открыть в Терминале)
