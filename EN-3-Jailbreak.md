@@ -451,9 +451,9 @@ Close the game, proceed to the Wiki section "Usage"
 - Installing MCSwitchFS-kaiHEN:
 
     1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2
-       - Or take the files from the MCSwitchFS-kaiHEN downloaded below
+        - Or take the files from the MCSwitchFS-kaiHEN downloaded below
     1. Download the [MCSwitchFS-kaiHEN-vX.X.X.zip](https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/latest/) archive and unpack it to a convenient location
-    1. Launch the game Minecraft Bedrock on the Switch 2, press "Play". If it gives an error or freezes - restart the game and try again
+    1. Launch the game Minecraft Bedrock on the Switch 2, press "Play". If it gives an error or freezes - enable airplane mode before launching the game, and disable it once BedROP has started
     1. Enter the command, the IPv4 of your Switch 2 will be written on the screen
 
         ```sh
@@ -511,9 +511,9 @@ Close the game, proceed to the Wiki section "Usage"
 - Installing MCSwitchFS-kaiHEN:
 
     1. Download the [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) pack and unpack the contents of the archive to the MicroSD of your Switch 2
-       - Or take the files from the MCSwitchFS-kaiHEN downloaded below
+        - Or take the files from the MCSwitchFS-kaiHEN downloaded below
     1. Download the [MCSwitchFS-kaiHEN-vX.X.X.zip](https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/latest/) archive and unpack it to a convenient location
-    1. Launch the game Minecraft Bedrock on the Switch 2, press "Play". If it gives an error or freezes - restart the game and try again
+    1. Launch the game Minecraft Bedrock on the Switch 2, press "Play". If it gives an error or freezes - enable airplane mode before launching the game, and disable it once BedROP has started
     1. Enter the command, the IPv4 of your Switch 2 will be written on the screen
 
         ```sh

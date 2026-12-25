@@ -450,9 +450,9 @@
 - Установка MCSwitchFS-kaiHEN:
 
     1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2
-       - Или берём файлы из скачанного далее MCSwitchFS-kaiHEN
+        - Или берём файлы из скачанного далее MCSwitchFS-kaiHEN
     1. Скачиваем архив [MCSwitchFS-kaiHEN-vX.X.X.zip](https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/latest/) и распаковываем в удобном месте
-    1. Запускаем на Свитч 2 игру Minecraft Bedrock, нажимаем "Играть". Если выдаст ошибку или зависнет - перезапустите игру и попробуйте ещё раз
+    1. Запускаем на Свитч 2 игру Minecraft, нажимаем "Играть". Если выдаст ошибку или зависнет - включите режим полёта перед запуском игры и отключите его после старта BedROP
     1. Вводим команду, IPv4 вашего Switch 2 будет написан на экране
 
         ```sh
@@ -510,7 +510,7 @@
 - Установка MCSwitchFS-kaiHEN:
 
     1. Скачиваем сборку [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/) и распаковываем содержимое архива на MicroSD вашего Свитч 2
-       - Или берём файлы из скачанного далее MCSwitchFS-kaiHEN
+        - Или берём файлы из скачанного далее MCSwitchFS-kaiHEN
     1. Скачиваем архив [MCSwitchFS-kaiHEN-vX.X.X.zip](https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/latest/) и распаковываем в удобном месте
     1. Запускаем на Свитч 2 игру Minecraft Bedrock, нажимаем "Играть". Если выдаст ошибку или зависнет - перезапустите игру и попробуйте ещё раз
     1. Вводим команду, IPv4 вашего Switch 2 будет написан на экране
