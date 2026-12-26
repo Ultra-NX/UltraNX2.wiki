@@ -578,11 +578,11 @@
 
 1. Скачиваем хоумбрю [JKSV-NS2-X.X.X.nro](https://github.com/Aster145/JKSV-NS2/releases/latest) и помещаем по пути /switch/JKSV-NS2/ на MicroSD вашего Свитч 2  
 (Уже есть в составе [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/))
-1. Скачиваем архив [seedsow-semi-untethered.zip](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/seedsow-semi-untethered.zip) и помещаем по пути /JKSV/010042D022AEA000/ (/JKSV/0100EE5021C9E000/ для полной версии игры) на MicroSD вашего Свитч 2  
+1. Скачиваем архив [seedsow-fs-kaihen](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/seedsow-fs-kaihen.zip) и помещаем по пути /JKSV/010042D022AEA000/ (/JKSV/0100EE5021C9E000/ для полной версии игры) на MicroSD вашего Свитч 2  
 1. Запускаем на Свитч 2 игру SeedSow Lullaby для создания сохранения на профиле
 1. Закрываем игру, заходим в HB Menu (R+Игра), запускаем JKSV-NS2
 1. Выбираем профиль на который хотим установить сохранение с эксплоитом
-1. Выбираем иконку SeedSow Lullaby - (A) - seedsow-semi-untethered.zip - (Y) - зажать (A)
+1. Выбираем иконку SeedSow Lullaby - (A) - seedsow-fs-kaihen.zip - (Y) - зажать (A)
 1. Сохранение с эксплоитом установлено, переходим к "Активации эксплоита"
 
 <br>

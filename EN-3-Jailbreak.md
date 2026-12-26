@@ -579,11 +579,11 @@ Close the game, proceed to the Wiki section "Usage"
 
 1. Download the homebrew [JKSV-NS2-X.X.X.nro](https://github.com/Aster145/JKSV-NS2/releases/latest) and place it at the path /switch/JKSV-NS2/ on the MicroSD of your Switch 2  
 (Already included in [UltraNX2](https://github.com/Ultra-NX/UltraNX2/releases/latest/))
-1. Download the [seedsow-semi-untethered.zip](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/seedsow-semi-untethered.zip) archive and place it at the path /JKSV/010042D022AEA000/ (/JKSV/0100EE5021C9E000/ for the full version of the game) on the MicroSD of your Switch 2  
+1. Download the [seedsow-fs-kaihen](https://github.com/Ultra-NX/Ultra-Resources/releases/download/Switch-2/seedsow-fs-kaihen.zip) archive and place it at the path /JKSV/010042D022AEA000/ (/JKSV/0100EE5021C9E000/ for the full version of the game) on the MicroSD of your Switch 2  
 1. Launch the game SeedSow Lullaby on the Switch 2 to create a save on the profile
 1. Close the game, go to HB Menu (R+Game), launch JKSV-NS2
 1. Select the profile onto which we want to install the save with the exploit
-1. Select the SeedSow Lullaby icon - (A) - seedsow-semi-untethered.zip - (Y) - hold (A)
+1. Select the SeedSow Lullaby icon - (A) - seedsow-fs-kaihen.zip - (Y) - hold (A)
 1. The save with the exploit is installed, proceed to "Exploit activation"
 
 <br>
